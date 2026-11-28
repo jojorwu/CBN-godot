@@ -1,0 +1,43 @@
+[
+  {
+    "type": "mutation",
+    "id": "SANDE_HEAT_TOLERANT",
+    "//": "Effects are applied in main.lua (TRAIT_MODS).",
+    "name": { "str": "Heat-Tolerant Spine" },
+    "points": 2,
+    "description": "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down.",
+    "starting_trait": true,
+    "valid": false,
+    "cancels": [ "SANDE_HEAT_SENSITIVE" ]
+  },
+  {
+    "type": "mutation",
+    "id": "SANDE_CHROME_ADAPTED",
+    "name": { "str": "Chrome-Adapted Nerves" },
+    "points": 4,
+    "description": "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much.",
+    "starting_trait": true,
+    "valid": false,
+    "cancels": [ "SANDE_NEURAL_FRAGILE" ]
+  },
+  {
+    "type": "mutation",
+    "id": "SANDE_HEAT_SENSITIVE",
+    "name": { "str": "Heat-Sensitive Spine" },
+    "points": -2,
+    "description": "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload.",
+    "starting_trait": true,
+    "valid": false,
+    "cancels": [ "SANDE_HEAT_TOLERANT" ]
+  },
+  {
+    "type": "mutation",
+    "id": "SANDE_NEURAL_FRAGILE",
+    "name": { "str": "Fragile Nerves" },
+    "points": -2,
+    "description": "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much.",
+    "starting_trait": true,
+    "valid": false,
+    "cancels": [ "SANDE_CHROME_ADAPTED" ]
+  }
+]

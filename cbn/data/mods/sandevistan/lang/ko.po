@@ -1,0 +1,194 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "산데비스탄 Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "민간용 보급형 척추 가속기입니다.  작동하면 두 배로 빨라지고 세상은 절반 속도로 느려집니다.  가동 비용은 싸지만 방열판이 약해 금방 과열되고, 행동마다 상위 모델보다 전력을 더 씁니다."
+
+msgid "Sandevistan Mk.2"
+msgstr "산데비스탄 Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "길거리에서 개조한 민간용 척추 가속기로, 방열판이 추가되어 있습니다.  작동하면 2.5배 빨라지고 세상은 원래 속도의 40%로 느려집니다."
+
+msgid "Sandevistan Mk.3"
+msgstr "산데비스탄 Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "기업 경비용으로 팔리던 전문가용 척추 가속기입니다.  작동하면 세 배 빨라지고 세상은 원래 속도의 30%로 느려집니다."
+
+msgid "Sandevistan Mk.4"
+msgstr "산데비스탄 Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "합법적으로 살 수 있던 최고의 척추 가속기입니다.  작동하면 3.5배 빨라지고 세상은 원래 속도의 4분의 1로 느려집니다."
+
+msgid "Military Sandevistan"
+msgstr "군용 산데비스탄"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "길거리에서 팔리던 어떤 것보다도 월등한 군용 척추 가속기입니다.  작동하면 네 배 빨라지고 세상은 거의 멈춥니다.  군용 방열판과 전력 배선 덕분에 어떤 민간 모델보다 잘 식고 행동당 전력도 적게 씁니다."
+
+msgid "Prototype Sandevistan"
+msgstr "산데비스탄 시제품"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "군 연구소에서 만든 실험용 척추 가속기입니다.  작동하면 다섯 배 빨라지고 시간은 거의 멈춥니다.  지금까지 만들어진 가장 효율적인 모델이지만 열이 많이 납니다."
+
+msgid "Sandevistan engaged"
+msgstr "산데비스탄 작동 중"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "세상이 평평한 초록빛 안개 속을 기어간다.  모든 것이 너무 느리다."
+
+msgid "Spine warm"
+msgstr "척추 따뜻함"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "산데비스탄 하우징이 데워지고 있다."
+
+msgid "Spine hot"
+msgstr "척추 뜨거움"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "척추가 타는 듯하다.  산데비스탄이 한계에 가깝다."
+
+msgid "Spine CRITICAL"
+msgstr "척추 위험"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "시야가 흔들리고 이가 욱신거린다.  지금 당장 꺼라."
+
+msgid "Spine OVERLOADED"
+msgstr "척추 과부하"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "산데비스탄이 한계를 넘어 작동하며 신경을 태우고 있다.  매 순간이 피를 대가로 한다."
+
+msgid "Sandevistan cooling down"
+msgstr "산데비스탄 냉각 중"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "척추를 따라 붙은 방열판이 식으며 딸깍거린다.  다 식을 때까지 산데비스탄은 작동하지 않는다."
+
+msgid "afterimage"
+msgstr "잔상"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "산데비스탄 Mk.1 CBM"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "아직 멸균 포장된 민간용 척추 가속 장치.  설치 설명서에는 열과 신경 부담에 관한 경고가 세 페이지나 있다."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "산데비스탄 Mk.2 CBM"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "개조된 척추 가속 장치로, 추가 방열판이 전체 길이를 따라 볼트로 고정되어 있다."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "산데비스탄 Mk.3 CBM"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "기업 경비용 케이스에 든 전문가용 척추 가속 장치.  시리얼 명판이 아직 멀쩡하다."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "산데비스탄 Mk.4 CBM"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "푹신한 케이스에 든 최고급 민간용 척추 가속 장치.  보증서는 세상과 함께 만료되었다."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "군용 산데비스탄 CBM"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "시리얼 번호가 갈려 나간 무광 검정 군용 척추 가속기.  방열판이 전체 길이에 걸쳐 그을려 있다.  이전 착용자는 아마 제때 멈추지 못했을 것이다."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "산데비스탄 시제품 CBM"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "연구소 격리 케이스에 든 표식 없는 척추 가속기.  방열판의 절반은 손으로 납땜되어 있고, 케이스의 메모에는 \"30초 이상 사용 금지\"라고 적혀 있다."
+
+msgid "Sandevistan"
+msgstr "산데비스탄"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "산데비스탄 라인업을 추가합니다: 민간용 Mk.1부터 군용 시제품까지, 세상을 거의 멈추게 하는 척추 가속 CBM 6종입니다.  작동하는 동안 시야가 초록색이 되고, 몬스터는 거의 얼어붙으며, 무지갯빛 잔상이 뒤따릅니다.  행동할 때마다 바이오닉 전력을 쓰고 척추가 뜨거워집니다.  100%를 넘으면 과부하로 몸이 다치고, 한계에 이르면 다운됩니다: 코피, 기절, 긴 냉각.  모든 모델과 관련 특성 4개는 캐릭터 생성 시 선택할 수 있습니다."
+
+msgid "Heat-Tolerant Spine"
+msgstr "내열성 척추"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "당신의 신경계는 가속기의 부담을 가볍게 넘긴다.  산데비스탄이 25% 느리게 달아오르고, 꺼지기 전까지 과부하를 25% 더 버틸 수 있다."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "크롬 적응 신경"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "당신의 몸은 크롬을 위해 태어났다.  산데비스탄이 40% 느리게 달아오르고, 50% 빨리 식으며, 과부하 피해가 절반으로 줄어든다."
+
+msgid "Heat-Sensitive Spine"
+msgstr "열에 약한 척추"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "가속기는 당신과 잘 맞은 적이 없다.  산데비스탄이 40% 빨리 달아오르고, 과부하 시 25% 일찍 꺼진다."
+
+msgid "Fragile Nerves"
+msgstr "약한 신경"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "당신의 신경은 쉽게 타 버린다.  산데비스탄이 40% 느리게 식고, 과부하 피해가 두 배가 된다."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>산데비스탄 다운.</color>  세상이 단숨에 원래 속도로 돌아온다."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "코에서 피가 흐르고 발밑의 바닥이 기운다."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "산데비스탄의 전력이 바닥나고 세상이 단숨에 원래 속도로 돌아온다."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "산데비스탄이 작동을 거부합니다: 척추 %d%%."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>산데비스탄 작동.</color>  주변의 모든 것이 거의 멈출 듯 느려진다."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "산데비스탄을 끈다.  세상이 갑자기 원래 속도를 되찾는다."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>산데비스탄 과부하.</color>  척추가 한계를 넘었다.  이제 매 순간이 피를 대가로 한다."
+
+msgid "OVERLOAD"
+msgstr "과부하"
+
+msgid "ENGAGED"
+msgstr "작동 중"
+
+msgid "COOLING"
+msgstr "냉각 중"
+
+msgid "ready"
+msgstr "준비"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "열 [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "전력 [%s] %4d kJ"

@@ -1,0 +1,212 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "Сандевистан Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "Гражданский спинальный ускоритель начального уровня.  Включённый, он ускоряет вас вдвое, а мир замедляется наполовину.  Дёшев в запуске, но слабые радиаторы быстро перегреваются, а каждое действие стоит больше энергии, чем у моделей получше."
+
+msgid "Sandevistan Mk.2"
+msgstr "Сандевистан Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "Доработанный уличными умельцами гражданский спинальный ускоритель с дополнительными радиаторами.  Включённый, он ускоряет вас в два с половиной раза, а мир замедляется до 40% от обычного темпа."
+
+msgid "Sandevistan Mk.3"
+msgstr "Сандевистан Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "Профессиональный спинальный ускоритель для корпоративной охраны.  Включённый, он ускоряет вас втрое, а мир замедляется до 30% от обычного темпа."
+
+msgid "Sandevistan Mk.4"
+msgstr "Сандевистан Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "Лучший спинальный ускоритель, который можно было купить легально.  Включённый, он ускоряет вас в три с половиной раза, а мир замедляется до четверти обычного темпа."
+
+msgid "Military Sandevistan"
+msgstr "Военный Сандевистан"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "Военный спинальный ускоритель, далеко превосходящий всё, что продавалось на улицах.  Включённый, он ускоряет вас вчетверо, а мир почти замирает.  Военные радиаторы и разводка питания охлаждают его лучше и тратят меньше энергии на действие, чем любая гражданская модель."
+
+msgid "Prototype Sandevistan"
+msgstr "Прототип Сандевистана"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "Экспериментальный спинальный ускоритель из военной лаборатории.  Включённый, он ускоряет вас впятеро, а время почти останавливается.  Самая экономичная модель из когда-либо созданных, но она сильно греется."
+
+msgid "Sandevistan engaged"
+msgstr "Сандевистан включён"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "Мир ползёт сквозь плоскую зелёную дымку.  Всё такое медленное."
+
+msgid "Spine warm"
+msgstr "Позвоночник тёплый"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "Корпус Сандевистана нагревается."
+
+msgid "Spine hot"
+msgstr "Позвоночник горячий"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "Позвоночник горит.  Сандевистан близок к пределу."
+
+msgid "Spine CRITICAL"
+msgstr "Позвоночник: КРИТИЧНО"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "Перед глазами всё плывёт, ноют зубы.  Выключайте его НЕМЕДЛЕННО."
+
+msgid "Spine OVERLOADED"
+msgstr "Позвоночник: ПЕРЕГРУЗ"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "Сандевистан работает за пределом и выжигает ваши нервы.  Каждое мгновение стоит крови."
+
+msgid "Sandevistan cooling down"
+msgstr "Сандевистан остывает"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "Радиаторы вдоль позвоночника потрескивают, остывая.  Пока они не остынут, Сандевистан не включится."
+
+msgid "afterimage"
+msgstr "остаточный образ"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "КБМ «Сандевистан Mk.1»"
+msgstr[1] "КБМ «Сандевистан Mk.1»"
+msgstr[2] "КБМ «Сандевистан Mk.1»"
+msgstr[3] "КБМ «Сандевистан Mk.1»"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "Гражданский спинальный ускоритель, ещё в стерильной упаковке.  В инструкции по установке три страницы предупреждений о нагреве и нервной нагрузке."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "КБМ «Сандевистан Mk.2»"
+msgstr[1] "КБМ «Сандевистан Mk.2»"
+msgstr[2] "КБМ «Сандевистан Mk.2»"
+msgstr[3] "КБМ «Сандевистан Mk.2»"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "Доработанный спинальный ускоритель с дополнительными радиаторами, прикрученными по всей длине."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "КБМ «Сандевистан Mk.3»"
+msgstr[1] "КБМ «Сандевистан Mk.3»"
+msgstr[2] "КБМ «Сандевистан Mk.3»"
+msgstr[3] "КБМ «Сандевистан Mk.3»"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "Профессиональный спинальный ускоритель в кейсе корпоративной охраны.  Табличка с серийным номером ещё цела."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "КБМ «Сандевистан Mk.4»"
+msgstr[1] "КБМ «Сандевистан Mk.4»"
+msgstr[2] "КБМ «Сандевистан Mk.4»"
+msgstr[3] "КБМ «Сандевистан Mk.4»"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "Топовый гражданский спинальный ускоритель в мягком кейсе, с гарантийным талоном, истёкшим вместе с миром."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "КБМ «Военный Сандевистан»"
+msgstr[1] "КБМ «Военный Сандевистан»"
+msgstr[2] "КБМ «Военный Сандевистан»"
+msgstr[3] "КБМ «Военный Сандевистан»"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "Матово-чёрный военный спинальный ускоритель со спиленными серийными номерами.  Радиаторы по всей длине обуглены.  Похоже, прежний владелец не успел вовремя остановиться."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "КБМ «Прототип Сандевистана»"
+msgstr[1] "КБМ «Прототип Сандевистана»"
+msgstr[2] "КБМ «Прототип Сандевистана»"
+msgstr[3] "КБМ «Прототип Сандевистана»"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "Немаркированный спинальный ускоритель в лабораторном контейнере.  Половина радиаторов припаяна вручную, а на кейсе наклейка: «НЕ ДОЛЬШЕ 30 СЕКУНД»."
+
+msgid "Sandevistan"
+msgstr "Сандевистан"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "Добавляет линейку Сандевистанов: шесть спинальных КБМ-ускорителей, от гражданского Mk.1 до военного прототипа, которые замедляют мир почти до остановки.  Пока он работает, зрение становится зелёным, монстры почти замирают, а за вами тянется шлейф радужных остаточных образов.  Каждое действие тратит бионическую энергию и греет позвоночник.  Выше 100% модуль перегружается и калечит вас, а на пределе отключается: кровь из носа, оглушение и долгое остывание.  Все модели и четыре связанные черты доступны при создании персонажа."
+
+msgid "Heat-Tolerant Spine"
+msgstr "Жаростойкий позвоночник"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "Ваша нервная система легко переносит нагрузку ускорителей.  Сандевистан греется у вас на 25% медленнее, а в перегруз его можно загнать на 25% дальше, прежде чем он отключится."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "Нервы под хром"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "Ваше тело создано для хрома.  Сандевистан греется на 40% медленнее, остывает на 50% быстрее, а перегруз калечит вдвое слабее."
+
+msgid "Heat-Sensitive Spine"
+msgstr "Чувствительный позвоночник"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "Ускорители вам никогда не подходили.  Сандевистан греется на 40% быстрее и в перегрузе отключается на 25% раньше."
+
+msgid "Fragile Nerves"
+msgstr "Хрупкие нервы"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "Ваши нервы легко выгорают.  Сандевистан остывает на 40% медленнее, а перегруз калечит вдвое сильнее."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>СБОЙ САНДЕВИСТАНА.</color>  Мир рывком возвращается к полной скорости."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "Из носа течёт кровь, пол уходит из-под ног."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "У Сандевистана кончилась энергия, и мир рывком возвращается к обычной скорости."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "Сандевистан не включается: позвоночник нагрет на %d%%."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>Сандевистан включён.</color>  Всё вокруг замедляется почти до остановки."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "Вы выключаете Сандевистан.  Мир рывком набирает скорость."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>ПЕРЕГРУЗ САНДЕВИСТАНА.</color>  Позвоночник за пределом.  Теперь каждое мгновение стоит крови."
+
+msgid "OVERLOAD"
+msgstr "ПЕРЕГРУЗ"
+
+msgid "ENGAGED"
+msgstr "ВКЛЮЧЁН"
+
+msgid "COOLING"
+msgstr "ОСТЫВАЕТ"
+
+msgid "ready"
+msgstr "готов"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "Нагрев [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "Энергия [%s] %4d кДж"

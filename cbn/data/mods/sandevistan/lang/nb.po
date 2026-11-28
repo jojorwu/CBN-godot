@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "Sandevistan Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "En sivil ryggradsakselerator på inngangsnivå.  Når den er aktiv, beveger du deg dobbelt så fort, og verden senker farten til det halve.  Billig å starte, men de svake kjøleribbene overopphetes raskt, og hver handling koster mer energi enn på bedre modeller."
+
+msgid "Sandevistan Mk.2"
+msgstr "Sandevistan Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "En gatetunet sivil ryggradsakselerator med ekstra kjøleribber.  Når den er aktiv, beveger du deg to og en halv gang så fort, og verden senker farten til 40% av tempoet sitt."
+
+msgid "Sandevistan Mk.3"
+msgstr "Sandevistan Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "En profesjonell ryggradsakselerator solgt til bedriftssikkerhet.  Når den er aktiv, beveger du deg tre ganger så fort, og verden senker farten til 30% av tempoet sitt."
+
+msgid "Sandevistan Mk.4"
+msgstr "Sandevistan Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "Den beste ryggradsakseleratoren man lovlig kunne kjøpe.  Når den er aktiv, beveger du deg tre og en halv gang så fort, og verden senker farten til en fjerdedel av tempoet sitt."
+
+msgid "Military Sandevistan"
+msgstr "Militær Sandevistan"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "En militær ryggradsakselerator, langt forbi alt som ble solgt på gata.  Når den er aktiv, beveger du deg fire ganger så fort mens verden nesten står stille.  Militære kjøleribber og strømføring kjøler den bedre og bruker mindre energi per handling enn noen sivil modell."
+
+msgid "Prototype Sandevistan"
+msgstr "Sandevistan-prototype"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "En eksperimentell ryggradsakselerator fra et militært laboratorium.  Når den er aktiv, beveger du deg fem ganger så fort mens tiden nesten står stille.  Den mest effektive modellen som noen gang er bygd, men den blir varm."
+
+msgid "Sandevistan engaged"
+msgstr "Sandevistan aktiv"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "Verden kryper forbi i et flatt grønt dis.  Alt er så tregt."
+
+msgid "Spine warm"
+msgstr "Ryggrad varm"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "Huset på Sandevistan-en din blir varmt."
+
+msgid "Spine hot"
+msgstr "Ryggrad het"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "Ryggraden din brenner.  Sandevistan er nær grensen sin."
+
+msgid "Spine CRITICAL"
+msgstr "Ryggrad KRITISK"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "Synet ditt flyter og tennene verker.  Slå den av NÅ."
+
+msgid "Spine OVERLOADED"
+msgstr "Ryggrad OVERBELASTET"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "Sandevistan går over grensen sin og koker nervene dine.  Hvert øyeblikk koster blod."
+
+msgid "Sandevistan cooling down"
+msgstr "Sandevistan kjøles ned"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "Kjøleribbene langs ryggraden tikker mens de kjøles.  Inntil da vil ikke Sandevistan aktiveres."
+
+msgid "afterimage"
+msgstr "etterbilde"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "Sandevistan Mk.1 CBM"
+msgstr[1] "Sandevistan Mk.1 CBM"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "En sivil ryggradsakseleratorenhet, fortsatt i steril emballasje.  Installasjonsveiledningen har tre sider med advarsler om varme og nervebelastning."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "Sandevistan Mk.2 CBM"
+msgstr[1] "Sandevistan Mk.2 CBM"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "En tunet ryggradsakseleratorenhet med kjøleribber boltet på i hele lengden."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "Sandevistan Mk.3 CBM"
+msgstr[1] "Sandevistan Mk.3 CBM"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "En profesjonell ryggradsakseleratorenhet i en koffert fra bedriftssikkerhet.  Serienummerplaten er fortsatt intakt."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "Sandevistan Mk.4 CBM"
+msgstr[1] "Sandevistan Mk.4 CBM"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "En sivil toppmodell av ryggradsakselerator i en polstret koffert, med et garantibevis som gikk ut sammen med verden."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "Militær Sandevistan CBM"
+msgstr[1] "Militær Sandevistan CBM"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "En mattsvart militær ryggradsakselerator med serienumre som er slipt bort.  Kjøleribbene er svidd i hele lengden.  Den som bar den før deg, stoppet nok ikke i tide."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "Sandevistan-prototype CBM"
+msgstr[1] "Sandevistan-prototype CBM"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "En umerket ryggradsakselerator i en laboratoriebeholder.  Halvparten av kjøleribbene er håndloddet, og en lapp på kofferten sier: «IKKE OVER 30 SEKUNDER»."
+
+msgid "Sandevistan"
+msgstr "Sandevistan"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "Legger til Sandevistan-serien: seks ryggradsakselerator-CBM-er, fra den sivile Mk.1 til en militær prototype, som får verden nesten til å stå stille.  Mens en går, blir synet ditt grønt, monstre fryser nesten, og du etterlater et spor av regnbuefargede etterbilder.  Hver handling bruker bionisk energi og varmer opp ryggraden.  Over 100% overbelastes enheten og skader deg; ved grensen krasjer den: neseblod, svimmelhet og lang nedkjøling.  Alle modeller og fire tilhørende egenskaper kan velges når du lager karakter."
+
+msgid "Heat-Tolerant Spine"
+msgstr "Varmebestandig ryggrad"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "Nervesystemet ditt tåler belastningen fra akseleratorer godt.  En Sandevistan varmes 25% saktere opp i deg, og du kan presse den 25% lenger inn i overbelastning før den slår seg av."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "Kromtilpassede nerver"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "Kroppen din er født for krom.  En Sandevistan varmes 40% saktere opp, kjøles 50% raskere ned, og overbelastning skader deg bare halvparten så mye."
+
+msgid "Heat-Sensitive Spine"
+msgstr "Varmefølsom ryggrad"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "Akseleratorer har aldri passet deg.  En Sandevistan varmes 40% raskere opp og slår seg av 25% tidligere ved overbelastning."
+
+msgid "Fragile Nerves"
+msgstr "Skjøre nerver"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "Nervene dine brenner lett ut.  En Sandevistan kjøles 40% saktere ned, og overbelastning skader deg dobbelt så mye."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>SANDEVISTAN-KRASJ.</color>  Verden smeller tilbake til full fart."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "Blodet renner fra nesen din, og gulvet vipper under deg."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "Sandevistan-en din går tom for energi, og verden smeller tilbake til normal fart."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "Sandevistan nekter å aktiveres: ryggrad på %d%%."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>Sandevistan aktiv.</color>  Alt rundt deg senker farten nesten til stillstand."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "Du slår av Sandevistan.  Verden rykker tilbake opp i fart."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>SANDEVISTAN-OVERBELASTNING.</color>  Ryggraden din er over grensen.  Nå koster hvert øyeblikk blod."
+
+msgid "OVERLOAD"
+msgstr "OVERBELASTNING"
+
+msgid "ENGAGED"
+msgstr "AKTIV"
+
+msgid "COOLING"
+msgstr "KJØLES"
+
+msgid "ready"
+msgstr "klar"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "Varme [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "Energi [%s] %4d kJ"

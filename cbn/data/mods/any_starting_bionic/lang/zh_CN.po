@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Any Starting Bionic"
+msgstr "任意初始生化插件"
+
+msgid "Every bionic of the base game can be picked on the Bionics tab during character creation.  Remember to pick a power storage bionic too."
+msgstr "创建角色时可以在生化插件标签页中选择基础游戏的任意生化插件。别忘了同时选一个储能生化插件。"

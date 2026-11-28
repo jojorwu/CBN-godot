@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+msgid "Any Starting Bionic"
+msgstr "Qualquer biônico inicial"
+
+msgid "Every bionic of the base game can be picked on the Bionics tab during character creation.  Remember to pick a power storage bionic too."
+msgstr "Qualquer biônico do jogo base pode ser escolhido na aba Biônicos durante a criação do personagem.  Lembre-se de escolher também um biônico de armazenamento de energia."

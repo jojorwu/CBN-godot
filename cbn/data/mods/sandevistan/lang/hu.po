@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "Sandevistan Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "Belépő szintű polgári gerincgyorsító.  Bekapcsolva kétszer olyan gyors leszel, a világ pedig a felére lassul.  Olcsó elindítani, de a gyenge hűtőbordák hamar túlmelegednek, és minden cselekvés több energiába kerül, mint a jobb modelleken."
+
+msgid "Sandevistan Mk.2"
+msgstr "Sandevistan Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "Utcán tuningolt polgári gerincgyorsító kiegészítő hűtőbordákkal.  Bekapcsolva két és félszer olyan gyors leszel, a világ pedig a tempója 40%-ára lassul."
+
+msgid "Sandevistan Mk.3"
+msgstr "Sandevistan Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "Vállalati biztonsági szolgálatoknak árult profi gerincgyorsító.  Bekapcsolva háromszor olyan gyors leszel, a világ pedig a tempója 30%-ára lassul."
+
+msgid "Sandevistan Mk.4"
+msgstr "Sandevistan Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "A legjobb gerincgyorsító, amit legálisan meg lehetett venni.  Bekapcsolva három és félszer olyan gyors leszel, a világ pedig a tempója negyedére lassul."
+
+msgid "Military Sandevistan"
+msgstr "Katonai Sandevistan"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "Katonai gerincgyorsító, messze túl mindenen, amit az utcán árultak.  Bekapcsolva négyszer olyan gyors leszel, miközben a világ szinte megáll.  A katonai hűtőbordák és tápellátás jobban hűtik, és cselekvésenként kevesebb energiát fogyaszt, mint bármely polgári modell."
+
+msgid "Prototype Sandevistan"
+msgstr "Sandevistan prototípus"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "Kísérleti gerincgyorsító egy katonai laborból.  Bekapcsolva ötször olyan gyors leszel, miközben az idő szinte megáll.  A valaha épített leghatékonyabb modell, de nagyon melegszik."
+
+msgid "Sandevistan engaged"
+msgstr "Sandevistan bekapcsolva"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "A világ lapos zöld ködben kúszik.  Minden olyan lassú."
+
+msgid "Spine warm"
+msgstr "Gerinc meleg"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "A Sandevistan háza melegedni kezd."
+
+msgid "Spine hot"
+msgstr "Gerinc forró"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "Ég a gerinced.  A Sandevistan a határa közelében jár."
+
+msgid "Spine CRITICAL"
+msgstr "Gerinc KRITIKUS"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "Úszik a látásod és sajognak a fogaid.  Kapcsold ki AZONNAL."
+
+msgid "Spine OVERLOADED"
+msgstr "Gerinc TÚLTERHELT"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "A Sandevistan a határán túl fut, és süti az idegeidet.  Minden pillanat vérbe kerül."
+
+msgid "Sandevistan cooling down"
+msgstr "Sandevistan hűl"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "A gerinced menti hűtőbordák kattognak, ahogy hűlnek.  Addig a Sandevistan nem kapcsol be."
+
+msgid "afterimage"
+msgstr "utókép"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "Sandevistan Mk.1 KBM"
+msgstr[1] "Sandevistan Mk.1 KBM"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "Polgári gerincgyorsító egység, még steril csomagolásban.  A beszerelési útmutató három oldalnyi figyelmeztetést tartalmaz a hőről és az idegi terhelésről."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "Sandevistan Mk.2 KBM"
+msgstr[1] "Sandevistan Mk.2 KBM"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "Tuningolt gerincgyorsító egység, teljes hosszában felcsavarozott hűtőbordákkal."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "Sandevistan Mk.3 KBM"
+msgstr[1] "Sandevistan Mk.3 KBM"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "Profi gerincgyorsító egység vállalati biztonsági bőröndben.  A sorozatszám-tábla még ép."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "Sandevistan Mk.4 KBM"
+msgstr[1] "Sandevistan Mk.4 KBM"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "Csúcskategóriás polgári gerincgyorsító egység párnázott bőröndben, a világgal együtt lejárt garanciajeggyel."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "Katonai Sandevistan KBM"
+msgstr[1] "Katonai Sandevistan KBM"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "Matt fekete katonai gerincgyorsító lecsiszolt sorozatszámokkal.  A hűtőbordák teljes hosszukban megperzselődtek.  Aki előtted viselte, valószínűleg nem állt meg időben."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "Sandevistan prototípus KBM"
+msgstr[1] "Sandevistan prototípus KBM"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "Jelöletlen gerincgyorsító laboratóriumi tartályban.  A hűtőbordák fele kézzel forrasztott, a bőröndön lévő cetli szerint: „NE HASZNÁLD 30 MÁSODPERCNÉL TOVÁBB”."
+
+msgid "Sandevistan"
+msgstr "Sandevistan"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "Hozzáadja a Sandevistan sorozatot: hat gerincgyorsító KBM-et a polgári Mk.1-től a katonai prototípusig, amelyek szinte megállítják a világot.  Működés közben a látásod zöld lesz, a szörnyek szinte megdermednek, és szivárványszínű utóképek csíkját hagyod magad után.  Minden cselekvés bionikus energiát fogyaszt és melegíti a gerincet.  100% felett az egység túlterhelődik és megsebez; a határon összeomlik: orrvérzés, kábulat és hosszú hűlés.  Minden modell és négy kapcsolódó tulajdonság választható karakteralkotáskor."
+
+msgid "Heat-Tolerant Spine"
+msgstr "Hőálló gerinc"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "Az idegrendszered könnyen viseli a gyorsítók terhelését.  A Sandevistan nálad 25%-kal lassabban melegszik, és 25%-kal tovább tolhatod túlterhelésbe, mielőtt leáll."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "Krómhoz szokott idegek"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "A tested a krómra született.  A Sandevistan 40%-kal lassabban melegszik, 50%-kal gyorsabban hűl, és a túlterhelés csak feleannyira sebez meg."
+
+msgid "Heat-Sensitive Spine"
+msgstr "Hőérzékeny gerinc"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "A gyorsítók sosem illettek hozzád.  A Sandevistan 40%-kal gyorsabban melegszik, és túlterheléskor 25%-kal korábban leáll."
+
+msgid "Fragile Nerves"
+msgstr "Törékeny idegek"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "Az idegeid könnyen kiégnek.  A Sandevistan 40%-kal lassabban hűl, és a túlterhelés kétszer annyira sebez meg."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>SANDEVISTAN ÖSSZEOMLÁS.</color>  A világ egy csapásra visszaáll teljes sebességre."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "Vér folyik az orrodból, és a padló megdől alattad."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "A Sandevistanod energiája elfogy, és a világ hirtelen visszaáll normál sebességre."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "A Sandevistan nem hajlandó bekapcsolni: gerinc %d%%-on."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>Sandevistan bekapcsolva.</color>  Körülötted minden szinte megállásig lassul."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "Kikapcsolod a Sandevistant.  A világ hirtelen visszanyeri a sebességét."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>SANDEVISTAN TÚLTERHELÉS.</color>  A gerinced túl van a határán.  Most minden pillanat vérbe kerül."
+
+msgid "OVERLOAD"
+msgstr "TÚLTERHELÉS"
+
+msgid "ENGAGED"
+msgstr "BEKAPCSOLVA"
+
+msgid "COOLING"
+msgstr "HŰL"
+
+msgid "ready"
+msgstr "kész"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "Hő [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "Energia [%s] %4d kJ"

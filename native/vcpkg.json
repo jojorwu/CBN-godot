@@ -1,0 +1,33 @@
+{
+  "name": "cbn-godot",
+  "version-string": "0.1",
+  "dependencies": [
+    "mimalloc",
+    "sdl3",
+    {
+      "name": "sdl3-image",
+      "default-features": false,
+      "features": [
+        "png",
+        "webp"
+      ]
+    },
+    "sdl3-ttf",
+    "sqlite3",
+    "zlib"
+  ],
+  "builtin-baseline": "a8f78d257ade3c2e7999c1129a6d29971ae32006",
+  "features": {
+    "tracy": {
+      "description": "Tracy profiler client (CMake option CBN_TRACY)",
+      "dependencies": [
+        {
+          "name": "tracy",
+          "features": [
+            "on-demand"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,206 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "Сандевистан Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "Цивилни кичмени убрзивач почетног нивоа.  Када је укључен, крећеш се двоструко брже, а свет се успорава на пола.  Јефтин за покретање, али слаби хладњаци се брзо прегревају и свака радња троши више енергије него код бољих модела."
+
+msgid "Sandevistan Mk.2"
+msgstr "Сандевистан Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "Цивилни кичмени убрзивач преправљен на улици, са додатним хладњацима.  Када је укључен, крећеш се два и по пута брже, а свет се успорава на 40% свог темпа."
+
+msgid "Sandevistan Mk.3"
+msgstr "Сандевистан Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "Професионални кичмени убрзивач продаван корпоративном обезбеђењу.  Када је укључен, крећеш се три пута брже, а свет се успорава на 30% свог темпа."
+
+msgid "Sandevistan Mk.4"
+msgstr "Сандевистан Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "Најбољи кичмени убрзивач који се могао легално купити.  Када је укључен, крећеш се три и по пута брже, а свет се успорава на четвртину свог темпа."
+
+msgid "Military Sandevistan"
+msgstr "Војни Сандевистан"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "Војни кичмени убрзивач, далеко изнад свега што се продавало на улици.  Када је укључен, крећеш се четири пута брже док свет скоро стоји.  Војни хладњаци и напајање боље га хладе и троше мање енергије по радњи од било ког цивилног модела."
+
+msgid "Prototype Sandevistan"
+msgstr "Прототип Сандевистана"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "Експериментални кичмени убрзивач из војне лабораторије.  Када је укључен, крећеш се пет пута брже док време скоро стоји.  Најефикаснији модел икада направљен, али се јако греје."
+
+msgid "Sandevistan engaged"
+msgstr "Сандевистан укључен"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "Свет пузи кроз равну зелену измаглицу.  Све је тако споро."
+
+msgid "Spine warm"
+msgstr "Кичма топла"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "Кућиште твог Сандевистана се загрева."
+
+msgid "Spine hot"
+msgstr "Кичма врела"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "Кичма те пече.  Сандевистан је близу своје границе."
+
+msgid "Spine CRITICAL"
+msgstr "Кичма КРИТИЧНО"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "Вид ти плива и зуби те боле.  Искључи га ОДМАХ."
+
+msgid "Spine OVERLOADED"
+msgstr "Кичма ПРЕОПТЕРЕЋЕНА"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "Сандевистан ради преко границе и пржи ти нерве.  Сваки тренутак кошта крви."
+
+msgid "Sandevistan cooling down"
+msgstr "Сандевистан се хлади"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "Хладњаци дуж кичме пуцкетају док се хладе.  Дотле се Сандевистан неће укључити."
+
+msgid "afterimage"
+msgstr "накнадна слика"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "CBM Сандевистан Mk.1"
+msgstr[1] "CBM Сандевистан Mk.1"
+msgstr[2] "CBM Сандевистан Mk.1"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "Цивилна јединица кичменог убрзивача, још у стерилном паковању.  Упутство за уградњу има три стране упозорења о топлоти и нервном оптерећењу."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "CBM Сандевистан Mk.2"
+msgstr[1] "CBM Сандевистан Mk.2"
+msgstr[2] "CBM Сандевистан Mk.2"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "Преправљена јединица кичменог убрзивача са хладњацима причвршћеним целом дужином."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "CBM Сандевистан Mk.3"
+msgstr[1] "CBM Сандевистан Mk.3"
+msgstr[2] "CBM Сандевистан Mk.3"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "Професионална јединица кичменог убрзивача у кутији корпоративног обезбеђења.  Плочица са серијским бројем је још читава."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "CBM Сандевистан Mk.4"
+msgstr[1] "CBM Сандевистан Mk.4"
+msgstr[2] "CBM Сандевистан Mk.4"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "Врхунска цивилна јединица кичменог убрзивача у подстављеној кутији, са гарантним листом који је истекао заједно са светом."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "CBM Војни Сандевистан"
+msgstr[1] "CBM Војни Сандевистан"
+msgstr[2] "CBM Војни Сандевистан"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "Мат црни војни кичмени убрзивач са избрушеним серијским бројевима.  Хладњаци су нагорели целом дужином.  Ко га је носио пре тебе, вероватно није стао на време."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "CBM Прототип Сандевистана"
+msgstr[1] "CBM Прототип Сандевистана"
+msgstr[2] "CBM Прототип Сандевистана"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "Необележени кичмени убрзивач у лабораторијском контејнеру.  Половина хладњака је ручно залемљена, а цедуља на кутији каже: „НЕ ДУЖЕ ОД 30 СЕКУНДИ”."
+
+msgid "Sandevistan"
+msgstr "Сандевистан"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "Додаје линију Сандевистана: шест кичмених CBM убрзивача, од цивилног Mk.1 до војног прототипа, који успоравају свет скоро до заустављања.  Док ради, вид ти постаје зелен, чудовишта скоро замрзну, а за тобом остаје траг дугиних накнадних слика.  Свака радња троши бионичку енергију и греје кичму.  Изнад 100% јединица се преоптерећује и повређује те; на граници се руши: крварење из носа, омамљеност и дуго хлађење.  Сви модели и четири повезане особине могу се изабрати при прављењу лика."
+
+msgid "Heat-Tolerant Spine"
+msgstr "Кичма отпорна на топлоту"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "Твој нервни систем лако подноси оптерећење убрзивача.  Сандевистан се код тебе греје 25% спорије и можеш га угурати 25% даље у преоптерећење пре него што се искључи."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "Нерви навикнути на хром"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "Твоје тело је рођено за хром.  Сандевистан се греје 40% спорије, хлади 50% брже, а преоптерећење те повређује упола мање."
+
+msgid "Heat-Sensitive Spine"
+msgstr "Кичма осетљива на топлоту"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "Убрзивачи ти никад нису пријали.  Сандевистан се греје 40% брже и у преоптерећењу се искључује 25% раније."
+
+msgid "Fragile Nerves"
+msgstr "Крхки нерви"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "Нерви ти лако прегоре.  Сандевистан се хлади 40% спорије, а преоптерећење те повређује дупло више."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>ПАД САНДЕВИСТАНА.</color>  Свет се нагло враћа на пуну брзину."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "Из носа ти тече крв, а под се нагиње испод тебе."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "Твом Сандевистану је нестало енергије и свет се нагло враћа на нормалну брзину."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "Сандевистан одбија да се укључи: кичма на %d%%."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>Сандевистан укључен.</color>  Све око тебе успорава скоро до заустављања."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "Искључујеш Сандевистан.  Свет нагло хвата брзину."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>ПРЕОПТЕРЕЋЕЊЕ САНДЕВИСТАНА.</color>  Кичма ти је преко границе.  Сада сваки тренутак кошта крви."
+
+msgid "OVERLOAD"
+msgstr "ПРЕОПТЕРЕЋЕЊЕ"
+
+msgid "ENGAGED"
+msgstr "УКЉУЧЕН"
+
+msgid "COOLING"
+msgstr "ХЛАДИ СЕ"
+
+msgid "ready"
+msgstr "спреман"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "Топлота [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "Енергија [%s] %4d kJ"

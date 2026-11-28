@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n % 10 != 1 || n % 100 == 11);\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "Sandevistan Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "Borgaralegur hryggjarhraðall í grunnflokki.  Þegar hann er virkur hreyfirðu þig tvöfalt hraðar og heimurinn hægir á sér um helming.  Ódýr í gangsetningu, en veikir kæliuggar ofhitna fljótt og hver aðgerð kostar meiri orku en á betri gerðum."
+
+msgid "Sandevistan Mk.2"
+msgstr "Sandevistan Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "Borgaralegur hryggjarhraðall sem breytt hefur verið á götunni, með aukakæliuggum.  Þegar hann er virkur hreyfirðu þig tvisvar og hálfu sinnum hraðar og heimurinn hægir á sér niður í 40% af hraða sínum."
+
+msgid "Sandevistan Mk.3"
+msgstr "Sandevistan Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "Fagmannlegur hryggjarhraðall seldur öryggisdeildum fyrirtækja.  Þegar hann er virkur hreyfirðu þig þrisvar sinnum hraðar og heimurinn hægir á sér niður í 30% af hraða sínum."
+
+msgid "Sandevistan Mk.4"
+msgstr "Sandevistan Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "Besti hryggjarhraðall sem hægt var að kaupa löglega.  Þegar hann er virkur hreyfirðu þig þrisvar og hálfu sinnum hraðar og heimurinn hægir á sér niður í fjórðung af hraða sínum."
+
+msgid "Military Sandevistan"
+msgstr "Sandevistan hersins"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "Hryggjarhraðall hersins, langt umfram allt sem selt var á götunni.  Þegar hann er virkur hreyfirðu þig fjórum sinnum hraðar á meðan heimurinn nánast stöðvast.  Kæliuggar og orkulagnir hersins kæla hann betur og nota minni orku á hverja aðgerð en nokkur borgaraleg gerð."
+
+msgid "Prototype Sandevistan"
+msgstr "Frumgerð Sandevistan"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "Tilraunahryggjarhraðall úr rannsóknarstofu hersins.  Þegar hann er virkur hreyfirðu þig fimm sinnum hraðar á meðan tíminn nánast stöðvast.  Skilvirkasta gerð sem smíðuð hefur verið, en hún hitnar mikið."
+
+msgid "Sandevistan engaged"
+msgstr "Sandevistan virkur"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "Heimurinn skríður áfram í flatri grænni móðu.  Allt er svo hægt."
+
+msgid "Spine warm"
+msgstr "Hryggur volgur"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "Hús Sandevistan-tækisins þíns er að hitna."
+
+msgid "Spine hot"
+msgstr "Hryggur heitur"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "Hryggurinn brennur.  Sandevistan er nálægt mörkum sínum."
+
+msgid "Spine CRITICAL"
+msgstr "Hryggur HÆTTUSTIG"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "Sjónin flýtur og tennurnar verkja.  Slökktu á honum STRAX."
+
+msgid "Spine OVERLOADED"
+msgstr "Hryggur YFIRHLAÐINN"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "Sandevistan keyrir umfram mörk sín og steikir taugarnar þínar.  Hvert augnablik kostar blóð."
+
+msgid "Sandevistan cooling down"
+msgstr "Sandevistan kólnar"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "Kæliuggarnir meðfram hryggnum tifa á meðan þeir kólna.  Þangað til virkjast Sandevistan ekki."
+
+msgid "afterimage"
+msgstr "eftirmynd"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "Sandevistan Mk.1 CBM"
+msgstr[1] "Sandevistan Mk.1 CBM"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "Borgaraleg hryggjarhraðalseining, enn í dauðhreinsuðum umbúðum.  Uppsetningarleiðbeiningarnar innihalda þrjár blaðsíður af viðvörunum um hita og taugaálag."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "Sandevistan Mk.2 CBM"
+msgstr[1] "Sandevistan Mk.2 CBM"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "Breytt hryggjarhraðalseining með kæliuggum boltuðum eftir allri lengdinni."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "Sandevistan Mk.3 CBM"
+msgstr[1] "Sandevistan Mk.3 CBM"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "Fagmannleg hryggjarhraðalseining í tösku öryggisdeildar fyrirtækis.  Raðnúmeraplatan er enn heil."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "Sandevistan Mk.4 CBM"
+msgstr[1] "Sandevistan Mk.4 CBM"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "Borgaraleg hryggjarhraðalseining í hæsta gæðaflokki í bólstraðri tösku, með ábyrgðarskírteini sem rann út með heiminum."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "Sandevistan hersins CBM"
+msgstr[1] "Sandevistan hersins CBM"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "Mattsvartur hryggjarhraðall hersins með afslípuðum raðnúmerum.  Kæliuggarnir eru sviðnir eftir allri lengdinni.  Sá sem bar hann á undan þér hætti líklega ekki í tæka tíð."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "Frumgerð Sandevistan CBM"
+msgstr[1] "Frumgerð Sandevistan CBM"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "Ómerktur hryggjarhraðall í rannsóknarstofuíláti.  Helmingur kæliugganna er handlóðaður, og miði á töskunni segir: „EKKI LENGUR EN 30 SEKÚNDUR“."
+
+msgid "Sandevistan"
+msgstr "Sandevistan"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "Bætir við Sandevistan-línunni: sex hryggjarhraðals-CBM, frá borgaralegu Mk.1 upp í frumgerð hersins, sem hægja á heiminum nánast niður í kyrrstöðu.  Á meðan einn keyrir verður sjónin græn, skrímsli nánast frjósa og þú skilur eftir þig slóð af regnbogalitum eftirmyndum.  Hver aðgerð notar lífvélræna orku og hitar hrygginn.  Yfir 100% yfirhleðst einingin og meiðir þig; við mörkin hrynur hún: blóðnasir, svimi og löng kólnun.  Allar gerðir og fjóra tengda eiginleika má velja við gerð persónu."
+
+msgid "Heat-Tolerant Spine"
+msgstr "Hitaþolinn hryggur"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "Taugakerfið þitt þolir álag hraðla auðveldlega.  Sandevistan hitnar 25% hægar í þér, og þú getur ýtt honum 25% lengra inn í yfirhleðslu áður en hann slokknar."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "Krómaðlagaðar taugar"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "Líkami þinn er fæddur fyrir króm.  Sandevistan hitnar 40% hægar, kólnar 50% hraðar, og yfirhleðsla skaðar þig aðeins hálfu minna."
+
+msgid "Heat-Sensitive Spine"
+msgstr "Hitanæmur hryggur"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "Hraðlar hafa aldrei hentað þér.  Sandevistan hitnar 40% hraðar og slokknar 25% fyrr í yfirhleðslu."
+
+msgid "Fragile Nerves"
+msgstr "Brothættar taugar"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "Taugarnar þínar brenna auðveldlega út.  Sandevistan kólnar 40% hægar, og yfirhleðsla skaðar þig tvöfalt meira."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>SANDEVISTAN HRUN.</color>  Heimurinn skellur aftur á fullan hraða."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "Blóð rennur úr nefinu á þér og gólfið hallast undir þér."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "Sandevistan-tækið þitt verður orkulaust og heimurinn skellur aftur á venjulegan hraða."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "Sandevistan neitar að virkjast: hryggur í %d%%."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>Sandevistan virkur.</color>  Allt í kringum þig hægir á sér nánast niður í kyrrstöðu."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "Þú slekkur á Sandevistan.  Heimurinn rykkist aftur upp í hraða."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>SANDEVISTAN YFIRHLEÐSLA.</color>  Hryggurinn er kominn yfir mörkin.  Nú kostar hvert augnablik blóð."
+
+msgid "OVERLOAD"
+msgstr "YFIRHLEÐSLA"
+
+msgid "ENGAGED"
+msgstr "VIRKUR"
+
+msgid "COOLING"
+msgstr "KÓLNAR"
+
+msgid "ready"
+msgstr "tilbúinn"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "Hiti [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "Orka [%s] %4d kJ"

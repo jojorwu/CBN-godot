@@ -1,0 +1,194 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "サンデヴィスタン Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "民生用の入門向け脊椎加速装置です。起動すると移動速度が2倍になり、世界は半分の速さに遅くなります。起動は安価ですが、放熱板が貧弱ですぐに過熱し、上位モデルより行動ごとの電力消費が大きくなります。"
+
+msgid "Sandevistan Mk.2"
+msgstr "サンデヴィスタン Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "ストリートでチューンされた民生用脊椎加速装置で、追加の放熱板が付いています。起動すると速度が2.5倍になり、世界は本来の40%の速さに遅くなります。"
+
+msgid "Sandevistan Mk.3"
+msgstr "サンデヴィスタン Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "企業警備向けに販売されたプロ仕様の脊椎加速装置です。起動すると速度が3倍になり、世界は本来の30%の速さに遅くなります。"
+
+msgid "Sandevistan Mk.4"
+msgstr "サンデヴィスタン Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "合法的に買えた中で最高の脊椎加速装置です。起動すると速度が3.5倍になり、世界は本来の4分の1の速さに遅くなります。"
+
+msgid "Military Sandevistan"
+msgstr "軍用サンデヴィスタン"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "ストリートで売られていたどんな製品も遥かに凌ぐ軍用脊椎加速装置です。起動すると速度が4倍になり、世界はほとんど止まります。軍用の放熱板と電力経路のおかげで、どの民生モデルよりもよく冷え、行動ごとの電力消費も少なくなっています。"
+
+msgid "Prototype Sandevistan"
+msgstr "サンデヴィスタン試作型"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "軍の研究所で作られた実験的な脊椎加速装置です。起動すると速度が5倍になり、時間はほとんど止まります。史上最も効率的なモデルですが、発熱が激しいです。"
+
+msgid "Sandevistan engaged"
+msgstr "サンデヴィスタン起動中"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "世界が平坦な緑の靄の中を這うように進む。何もかもがとても遅い。"
+
+msgid "Spine warm"
+msgstr "脊椎:温かい"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "サンデヴィスタンの筐体が温まってきた。"
+
+msgid "Spine hot"
+msgstr "脊椎:高温"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "脊椎が焼けるように熱い。サンデヴィスタンは限界に近い。"
+
+msgid "Spine CRITICAL"
+msgstr "脊椎:危険"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "視界が揺らぎ、歯が疼く。今すぐ停止しろ。"
+
+msgid "Spine OVERLOADED"
+msgstr "脊椎:過負荷"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "サンデヴィスタンが限界を超えて稼働し、神経を焼いている。一瞬ごとに血が流れる。"
+
+msgid "Sandevistan cooling down"
+msgstr "サンデヴィスタン冷却中"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "脊椎に沿った放熱板が冷えながらカチカチと鳴っている。冷えるまでサンデヴィスタンは起動しない。"
+
+msgid "afterimage"
+msgstr "残像"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "CBM: サンデヴィスタン Mk.1"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "民生用の脊椎加速ユニット。まだ滅菌包装されたままだ。取扱説明書には熱と神経負荷に関する警告が3ページもある。"
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "CBM: サンデヴィスタン Mk.2"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "チューンされた脊椎加速ユニット。追加の放熱板が全長にわたってボルト留めされている。"
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "CBM: サンデヴィスタン Mk.3"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "企業警備用ケースに収められたプロ仕様の脊椎加速ユニット。シリアルプレートはまだ無傷だ。"
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "CBM: サンデヴィスタン Mk.4"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "クッション入りケースに収められた最高級の民生用脊椎加速ユニット。保証書は世界と一緒に期限切れになった。"
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "CBM: 軍用サンデヴィスタン"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "シリアル番号が削り取られたマットブラックの軍用脊椎加速装置。放熱板は全長にわたって焦げている。前の持ち主はきっと止め時を誤ったのだろう。"
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "CBM: サンデヴィスタン試作型"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "研究所の収容ケースに入った無刻印の脊椎加速装置。放熱板の半分は手作業ではんだ付けされ、ケースの付箋には「30秒を超えるな」と書かれている。"
+
+msgid "Sandevistan"
+msgstr "サンデヴィスタン"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "サンデヴィスタン・シリーズを追加します。民生用Mk.1から軍の試作型まで、世界をほぼ停止させる6種の脊椎加速CBMです。起動中は視界が緑になり、モンスターはほぼ静止し、虹色の残像が後に続きます。行動ごとにバイオニック電力を消費し、脊椎が熱くなります。100%を超えると過負荷になって体を傷つけ、限界に達するとクラッシュします:鼻血、朦朧、長い冷却時間。全モデルと関連する4つの特性はキャラクター作成時に選択できます。"
+
+msgid "Heat-Tolerant Spine"
+msgstr "耐熱性の脊椎"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "あなたの神経系は加速装置の負荷を難なく受け流す。サンデヴィスタンの発熱が25%遅くなり、停止するまで過負荷を25%先まで押し込める。"
+
+msgid "Chrome-Adapted Nerves"
+msgstr "クローム適応神経"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "あなたの体はクロームのために生まれてきた。サンデヴィスタンの発熱が40%遅く、冷却が50%速くなり、過負荷のダメージは半分になる。"
+
+msgid "Heat-Sensitive Spine"
+msgstr "熱に弱い脊椎"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "加速装置はどうも体に合わない。サンデヴィスタンの発熱が40%速くなり、過負荷時に25%早く停止する。"
+
+msgid "Fragile Nerves"
+msgstr "脆い神経"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "あなたの神経は焼き切れやすい。サンデヴィスタンの冷却が40%遅くなり、過負荷のダメージが2倍になる。"
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>サンデヴィスタン クラッシュ。</color>世界が一気に元の速さへ戻る。"
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "鼻から血が流れ、足元の床が傾く。"
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "サンデヴィスタンの電力が尽き、世界が一気に元の速さへ戻った。"
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "サンデヴィスタンが起動を拒否した:脊椎温度 %d%%。"
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>サンデヴィスタン起動。</color>周囲のすべてがほぼ止まるほど遅くなる。"
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "サンデヴィスタンを停止した。世界が急に元の速さを取り戻す。"
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>サンデヴィスタン 過負荷。</color>脊椎が限界を超えた。これからは一瞬ごとに血が流れる。"
+
+msgid "OVERLOAD"
+msgstr "過負荷"
+
+msgid "ENGAGED"
+msgstr "起動中"
+
+msgid "COOLING"
+msgstr "冷却中"
+
+msgid "ready"
+msgstr "待機"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "発熱 [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "電力 [%s] %4d kJ"

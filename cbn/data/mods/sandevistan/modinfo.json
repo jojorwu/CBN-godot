@@ -1,0 +1,16 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "sandevistan",
+    "name": "Sandevistan",
+    "authors": [
+      "maksi"
+    ],
+    "description": "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation.",
+    "category": "content",
+    "lua_api_version": 2,
+    "dependencies": [
+      "bn"
+    ]
+  }
+]

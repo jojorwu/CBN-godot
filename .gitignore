@@ -1,0 +1,15 @@
+﻿# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Build outputs
+/native/build/
+/bin/
+/cbn_godot.dll
+/*.pck
+/logs/
+native/godot-cpp/__pycache__/
+
+# Local settings
+.claude/settings.local.json
+/Текстовий документ.txt

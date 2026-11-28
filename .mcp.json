@@ -1,0 +1,1 @@
+{"mcpServers":{"godot":{"type":"stdio","command":"npx","args":["-y","@coding-solo/godot-mcp"],"env":{"GODOT_PATH":"D:\\SteamLibrary\\steamapps\\common\\Godot Engine\\godot.windows.opt.tools.64.exe"}}}}

@@ -1,0 +1,194 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "斯安威斯坦 Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "一款民用入门级脊柱加速器。启动后你的速度翻倍，世界减慢一半。启动成本低，但散热片太弱，很快就会过热，而且每次行动消耗的能量比更好的型号多。"
+
+msgid "Sandevistan Mk.2"
+msgstr "斯安威斯坦 Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "一款街头改装的民用脊柱加速器，加装了散热片。启动后你的速度提升到2.5倍，世界减慢到原本节奏的40%。"
+
+msgid "Sandevistan Mk.3"
+msgstr "斯安威斯坦 Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "一款卖给企业安保的专业级脊柱加速器。启动后你的速度提升到3倍，世界减慢到原本节奏的30%。"
+
+msgid "Sandevistan Mk.4"
+msgstr "斯安威斯坦 Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "能合法买到的最好的脊柱加速器。启动后你的速度提升到3.5倍，世界减慢到原本节奏的四分之一。"
+
+msgid "Military Sandevistan"
+msgstr "军用斯安威斯坦"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "一款军用脊柱加速器，远超街头出售的任何产品。启动后你的速度提升到4倍，而世界几乎停止。军用散热片和供电线路让它比任何民用型号散热更好、每次行动耗能更少。"
+
+msgid "Prototype Sandevistan"
+msgstr "斯安威斯坦原型机"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "一款来自军方实验室的实验性脊柱加速器。启动后你的速度提升到5倍，而时间几乎静止。这是有史以来效率最高的型号，但发热严重。"
+
+msgid "Sandevistan engaged"
+msgstr "斯安威斯坦已启动"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "世界在一片扁平的绿色薄雾中缓缓爬行。一切都那么慢。"
+
+msgid "Spine warm"
+msgstr "脊柱温热"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "你的斯安威斯坦外壳正在变热。"
+
+msgid "Spine hot"
+msgstr "脊柱发烫"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "你的脊柱在灼烧。斯安威斯坦已接近极限。"
+
+msgid "Spine CRITICAL"
+msgstr "脊柱危急"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "你的视线摇晃，牙齿酸痛。立刻关掉它。"
+
+msgid "Spine OVERLOADED"
+msgstr "脊柱过载"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "斯安威斯坦正在超越极限运行，烧灼着你的神经。每一刻都要付出鲜血。"
+
+msgid "Sandevistan cooling down"
+msgstr "斯安威斯坦冷却中"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "沿着脊柱的散热片在冷却时咔嗒作响。冷却完成前斯安威斯坦无法启动。"
+
+msgid "afterimage"
+msgstr "残影"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "斯安威斯坦 Mk.1 CBM"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "一个民用脊柱加速单元，仍封在无菌包装里。安装手册里有整整三页关于发热和神经负荷的警告。"
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "斯安威斯坦 Mk.2 CBM"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "一个改装过的脊柱加速单元，整条都用螺栓加装了散热片。"
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "斯安威斯坦 Mk.3 CBM"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "一个装在企业安保箱里的专业级脊柱加速单元。序列号铭牌仍然完好。"
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "斯安威斯坦 Mk.4 CBM"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "一个装在软垫箱里的顶级民用脊柱加速单元，保修卡已随世界一起过期。"
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "军用斯安威斯坦 CBM"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "一条哑光黑色的军用脊柱加速器，序列号已被磨掉。整条散热片都被烧焦了。它的前任主人大概没能及时停下来。"
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "斯安威斯坦原型机 CBM"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "一条装在实验室收容箱里的无标记脊柱加速器。一半的散热片是手工焊接的，箱子上的便签写着：\"不要超过30秒\"。"
+
+msgid "Sandevistan"
+msgstr "斯安威斯坦"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "加入斯安威斯坦系列：六款脊柱加速CBM，从民用Mk.1到军用原型机，可让世界几乎静止。运行时你的视野会变绿，怪物几乎冻结，你身后留下一串彩虹残影。每次行动都会消耗生化能量并加热脊柱。超过100%时装置过载并伤害你；达到极限时会崩溃：流鼻血、眩晕和长时间冷却。所有型号和四个相关特质都可在创建角色时选择。"
+
+msgid "Heat-Tolerant Spine"
+msgstr "耐热脊柱"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "你的神经系统能轻松承受加速器的负荷。斯安威斯坦在你身上升温慢25%，并且在关闭前可以多承受25%的过载。"
+
+msgid "Chrome-Adapted Nerves"
+msgstr "铬适应神经"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "你的身体天生适合义体。斯安威斯坦升温慢40%，冷却快50%，过载对你的伤害减半。"
+
+msgid "Heat-Sensitive Spine"
+msgstr "怕热脊柱"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "加速器一直和你不太合。斯安威斯坦升温快40%，过载时提前25%关闭。"
+
+msgid "Fragile Nerves"
+msgstr "脆弱神经"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "你的神经很容易烧坏。斯安威斯坦冷却慢40%，过载对你的伤害加倍。"
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>斯安威斯坦崩溃。</color>世界猛然恢复到全速。"
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "鲜血从你的鼻子流下，脚下的地面开始倾斜。"
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "你的斯安威斯坦能量耗尽，世界猛然恢复正常速度。"
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "斯安威斯坦拒绝启动：脊柱温度 %d%%。"
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>斯安威斯坦已启动。</color>你周围的一切慢得几乎停止。"
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "你关闭了斯安威斯坦。世界猛地恢复了速度。"
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>斯安威斯坦过载。</color>你的脊柱已超过极限。现在每一刻都要付出鲜血。"
+
+msgid "OVERLOAD"
+msgstr "过载"
+
+msgid "ENGAGED"
+msgstr "已启动"
+
+msgid "COOLING"
+msgstr "冷却中"
+
+msgid "ready"
+msgstr "就绪"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "热量 [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "能量 [%s] %4d kJ"

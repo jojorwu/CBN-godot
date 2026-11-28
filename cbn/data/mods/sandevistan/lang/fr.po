@@ -1,0 +1,206 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "Sandevistan Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "Une colonne d'accélération civile d'entrée de gamme.  Activée, elle vous rend deux fois plus rapide et le monde ralentit de moitié.  Peu coûteuse à lancer, mais ses dissipateurs faibles surchauffent vite et chaque action coûte plus d'énergie que sur les meilleurs modèles."
+
+msgid "Sandevistan Mk.2"
+msgstr "Sandevistan Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "Une colonne d'accélération civile bricolée dans la rue, avec des dissipateurs ajoutés.  Activée, elle vous rend deux fois et demie plus rapide et le monde ralentit à 40% de son rythme."
+
+msgid "Sandevistan Mk.3"
+msgstr "Sandevistan Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "Une colonne d'accélération professionnelle vendue à la sécurité des corporations.  Activée, elle vous rend trois fois plus rapide et le monde ralentit à 30% de son rythme."
+
+msgid "Sandevistan Mk.4"
+msgstr "Sandevistan Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "La meilleure colonne d'accélération qu'on pouvait acheter légalement.  Activée, elle vous rend trois fois et demie plus rapide et le monde ralentit au quart de son rythme."
+
+msgid "Military Sandevistan"
+msgstr "Sandevistan militaire"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "Une colonne d'accélération militaire, bien au-delà de tout ce qui se vendait dans la rue.  Activée, elle vous rend quatre fois plus rapide tandis que le monde s'arrête presque.  Ses dissipateurs et son alimentation militaires la refroidissent mieux et dépensent moins d'énergie par action que n'importe quel modèle civil."
+
+msgid "Prototype Sandevistan"
+msgstr "Prototype de Sandevistan"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "Une colonne d'accélération expérimentale issue d'un laboratoire militaire.  Activée, elle vous rend cinq fois plus rapide tandis que le temps s'arrête presque.  Le modèle le plus efficace jamais construit, mais il chauffe beaucoup."
+
+msgid "Sandevistan engaged"
+msgstr "Sandevistan activé"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "Le monde rampe dans une brume verte et plate.  Tout est si lent."
+
+msgid "Spine warm"
+msgstr "Colonne tiède"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "Le boîtier de votre Sandevistan se réchauffe."
+
+msgid "Spine hot"
+msgstr "Colonne chaude"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "Votre colonne vertébrale brûle.  Le Sandevistan approche de sa limite."
+
+msgid "Spine CRITICAL"
+msgstr "Colonne CRITIQUE"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "Votre vue se trouble et vos dents vous font mal.  Coupez-le MAINTENANT."
+
+msgid "Spine OVERLOADED"
+msgstr "Colonne SURCHARGÉE"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "Le Sandevistan tourne au-delà de sa limite et grille vos nerfs.  Chaque instant coûte du sang."
+
+msgid "Sandevistan cooling down"
+msgstr "Sandevistan en refroidissement"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "Les dissipateurs le long de votre colonne cliquettent en refroidissant.  Le Sandevistan ne s'activera pas avant."
+
+msgid "afterimage"
+msgstr "image rémanente"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "MBC Sandevistan Mk.1"
+msgstr[1] "MBC Sandevistan Mk.1"
+msgstr[2] "MBC Sandevistan Mk.1"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "Une unité d'accélération vertébrale civile, encore sous emballage stérile.  Le manuel d'installation contient trois pages d'avertissements sur la chaleur et la charge nerveuse."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "MBC Sandevistan Mk.2"
+msgstr[1] "MBC Sandevistan Mk.2"
+msgstr[2] "MBC Sandevistan Mk.2"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "Une unité d'accélération vertébrale bricolée, avec des dissipateurs boulonnés sur toute sa longueur."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "MBC Sandevistan Mk.3"
+msgstr[1] "MBC Sandevistan Mk.3"
+msgstr[2] "MBC Sandevistan Mk.3"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "Une unité d'accélération vertébrale professionnelle dans une mallette de sécurité d'entreprise.  La plaque de série est encore intacte."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "MBC Sandevistan Mk.4"
+msgstr[1] "MBC Sandevistan Mk.4"
+msgstr[2] "MBC Sandevistan Mk.4"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "Une unité d'accélération vertébrale civile haut de gamme dans une mallette rembourrée, avec une carte de garantie expirée en même temps que le monde."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "MBC Sandevistan militaire"
+msgstr[1] "MBC Sandevistan militaire"
+msgstr[2] "MBC Sandevistan militaire"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "Une colonne d'accélération militaire noir mat aux numéros de série limés.  Ses dissipateurs sont calcinés sur toute la longueur.  Celui qui la portait avant vous ne s'est sans doute pas arrêté à temps."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "MBC Prototype de Sandevistan"
+msgstr[1] "MBC Prototype de Sandevistan"
+msgstr[2] "MBC Prototype de Sandevistan"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "Une colonne d'accélération sans marquage dans un conteneur de laboratoire.  La moitié des dissipateurs est soudée à la main, et un post-it sur la mallette indique : « NE PAS DÉPASSER 30 SECONDES »."
+
+msgid "Sandevistan"
+msgstr "Sandevistan"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "Ajoute la gamme Sandevistan : six MBC d'accélération vertébrale, du Mk.1 civil au prototype militaire, qui ralentissent le monde presque jusqu'à l'arrêt.  Pendant leur fonctionnement, votre vision devient verte, les monstres se figent presque et vous laissez une traînée d'images rémanentes arc-en-ciel.  Chaque action consomme de l'énergie bionique et chauffe la colonne.  Au-delà de 100% l'unité est en surcharge et vous blesse ; à la limite elle plante : saignement de nez, étourdissement et long refroidissement.  Tous les modèles et quatre traits associés sont disponibles à la création du personnage."
+
+msgid "Heat-Tolerant Spine"
+msgstr "Colonne résistante à la chaleur"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "Votre système nerveux encaisse sans peine la charge des accélérateurs.  Un Sandevistan chauffe 25% plus lentement chez vous, et vous pouvez le pousser 25% plus loin en surcharge avant qu'il ne se coupe."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "Nerfs adaptés au chrome"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "Votre corps est né pour le chrome.  Un Sandevistan chauffe 40% plus lentement, refroidit 50% plus vite, et la surcharge ne vous blesse que moitié moins."
+
+msgid "Heat-Sensitive Spine"
+msgstr "Colonne sensible à la chaleur"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "Les accélérateurs ne vous ont jamais réussi.  Un Sandevistan chauffe 40% plus vite et se coupe 25% plus tôt en surcharge."
+
+msgid "Fragile Nerves"
+msgstr "Nerfs fragiles"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "Vos nerfs grillent facilement.  Un Sandevistan refroidit 40% plus lentement, et la surcharge vous blesse deux fois plus."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>PLANTAGE DU SANDEVISTAN.</color>  Le monde reprend brutalement sa pleine vitesse."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "Le sang coule de votre nez et le sol bascule sous vos pieds."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "Votre Sandevistan tombe à court d'énergie et le monde reprend brusquement sa vitesse."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "Le Sandevistan refuse de s'activer : colonne à %d%%."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>Sandevistan activé.</color>  Tout autour de vous ralentit presque jusqu'à l'arrêt."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "Vous désactivez le Sandevistan.  Le monde reprend sa vitesse d'un coup."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>SURCHARGE DU SANDEVISTAN.</color>  Votre colonne est au-delà de sa limite.  Chaque instant coûte désormais du sang."
+
+msgid "OVERLOAD"
+msgstr "SURCHARGE"
+
+msgid "ENGAGED"
+msgstr "ACTIVÉ"
+
+msgid "COOLING"
+msgstr "REFROIDIT"
+
+msgid "ready"
+msgstr "prêt"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "Chaleur [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "Énergie [%s] %4d kJ"

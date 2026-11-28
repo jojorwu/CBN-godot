@@ -1,0 +1,197 @@
+[
+  {
+    "id": "bio_sandevistan_mk1",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Sandevistan Mk.1 CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain.",
+    "price": "12000 USD",
+    "weight": "1200 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_sandevistan_mk2",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Sandevistan Mk.2 CBM"
+    },
+    "looks_like": "bio_sandevistan_mk1",
+    "description": "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length.",
+    "price": "24000 USD",
+    "weight": "1400 g",
+    "difficulty": 7
+  },
+  {
+    "id": "bio_sandevistan_mk3",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Sandevistan Mk.3 CBM"
+    },
+    "looks_like": "bio_sandevistan_mk1",
+    "description": "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact.",
+    "price": "45000 USD",
+    "weight": "1700 g",
+    "difficulty": 8
+  },
+  {
+    "id": "bio_sandevistan_mk4",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Sandevistan Mk.4 CBM"
+    },
+    "looks_like": "bio_sandevistan_mk1",
+    "description": "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world.",
+    "price": "65000 USD",
+    "weight": "1900 g",
+    "difficulty": 8
+  },
+  {
+    "id": "bio_sandevistan",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Military Sandevistan CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time.",
+    "price": "95000 USD",
+    "weight": "2200 g",
+    "difficulty": 9
+  },
+  {
+    "id": "bio_sandevistan_proto",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Prototype Sandevistan CBM"
+    },
+    "looks_like": "bio_sandevistan",
+    "description": "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\".",
+    "price": "180000 USD",
+    "weight": "2500 g",
+    "difficulty": 10
+  },
+  {
+    "type": "item_group",
+    "id": "bionics_mil",
+    "//": "Soldiers, lab security, SWAT (harvest_maybe_military) and military loot.",
+    "items": [
+      [
+        "bio_sandevistan_mk2",
+        10
+      ],
+      [
+        "bio_sandevistan_mk3",
+        12
+      ],
+      [
+        "bio_sandevistan_mk4",
+        8
+      ],
+      [
+        "bio_sandevistan",
+        8
+      ]
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bionics_op",
+    "subtype": "distribution",
+    "//": "Bionic operators (harvest_bionics_op).",
+    "entries": [
+      {
+        "item": "bio_sandevistan",
+        "prob": 25
+      },
+      {
+        "item": "bio_sandevistan_mk4",
+        "prob": 15
+      },
+      {
+        "item": "bio_sandevistan_mk3",
+        "prob": 10
+      },
+      {
+        "item": "bio_sandevistan_proto",
+        "prob": 5
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bionics_sci",
+    "subtype": "distribution",
+    "//": "Scientists, nurses, surgeons (harvest_bionics_sci, harvest_maybe_sci) and labs.",
+    "entries": [
+      {
+        "item": "bio_sandevistan_mk1",
+        "prob": 15
+      },
+      {
+        "item": "bio_sandevistan_mk2",
+        "prob": 8
+      },
+      {
+        "item": "bio_sandevistan_proto",
+        "prob": 2
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bionics_common",
+    "subtype": "distribution",
+    "//": "Hospitals (hospital_medical_items) and civilian cyborg corpses (harvest_bionics_common).",
+    "entries": [
+      {
+        "item": "bio_sandevistan_mk1",
+        "prob": 8
+      },
+      {
+        "item": "bio_sandevistan_mk2",
+        "prob": 4
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "surgery",
+    "//": "Hospital operating rooms.",
+    "items": [
+      [
+        "bio_sandevistan_mk1",
+        4
+      ],
+      [
+        "bio_sandevistan_mk2",
+        2
+      ]
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "hospital_lab",
+    "//": "Hospital labs.",
+    "items": [
+      [
+        "bio_sandevistan_mk1",
+        4
+      ],
+      [
+        "bio_sandevistan_mk3",
+        1
+      ],
+      [
+        "bio_sandevistan_mk4",
+        1
+      ]
+    ]
+  }
+]

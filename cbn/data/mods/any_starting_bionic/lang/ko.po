@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Any Starting Bionic"
+msgstr "아무 시작 바이오닉"
+
+msgid "Every bionic of the base game can be picked on the Bionics tab during character creation.  Remember to pick a power storage bionic too."
+msgstr "캐릭터 생성 시 바이오닉 탭에서 기본 게임의 모든 바이오닉을 고를 수 있습니다.  전력 저장 바이오닉도 잊지 말고 고르세요."

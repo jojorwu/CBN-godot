@@ -1,0 +1,15 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "any_starting_bionic",
+    "name": "Any Starting Bionic",
+    "authors": [
+      "maksi"
+    ],
+    "description": "Every bionic of the base game can be picked on the Bionics tab during character creation.  Remember to pick a power storage bionic too.",
+    "category": "rebalance",
+    "dependencies": [
+      "bn"
+    ]
+  }
+]

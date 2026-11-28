@@ -1,0 +1,212 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n == 1 ? 0 : n % 1 == 0 && n >= 2 && n <= 4 ? 1 : n % 1 != 0 ? 2: 3);\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "Sandevistan Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "Základný civilný chrbticový urýchľovač.  Po zapnutí sa pohybuješ dvakrát rýchlejšie a svet sa spomalí na polovicu.  Lacný na spustenie, no slabé chladiče sa rýchlo prehrievajú a každá akcia stojí viac energie než pri lepších modeloch."
+
+msgid "Sandevistan Mk.2"
+msgstr "Sandevistan Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "Civilný chrbticový urýchľovač upravený na ulici, s prídavnými chladičmi.  Po zapnutí sa pohybuješ dva a pol krát rýchlejšie a svet sa spomalí na 40% svojho tempa."
+
+msgid "Sandevistan Mk.3"
+msgstr "Sandevistan Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "Profesionálny chrbticový urýchľovač predávaný firemnej ochranke.  Po zapnutí sa pohybuješ trikrát rýchlejšie a svet sa spomalí na 30% svojho tempa."
+
+msgid "Sandevistan Mk.4"
+msgstr "Sandevistan Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "Najlepší chrbticový urýchľovač, aký sa dal kúpiť legálne.  Po zapnutí sa pohybuješ tri a pol krát rýchlejšie a svet sa spomalí na štvrtinu svojho tempa."
+
+msgid "Military Sandevistan"
+msgstr "Vojenský Sandevistan"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "Vojenský chrbticový urýchľovač, ďaleko nad všetkým, čo sa predávalo na ulici.  Po zapnutí sa pohybuješ štyrikrát rýchlejšie, kým svet takmer stojí.  Vojenské chladiče a napájanie ho chladia lepšie a na akciu míňajú menej energie než ktorýkoľvek civilný model."
+
+msgid "Prototype Sandevistan"
+msgstr "Prototyp Sandevistanu"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "Experimentálny chrbticový urýchľovač z vojenského laboratória.  Po zapnutí sa pohybuješ päťkrát rýchlejšie, kým čas takmer stojí.  Najúspornejší model, aký bol kedy postavený, no veľmi sa zahrieva."
+
+msgid "Sandevistan engaged"
+msgstr "Sandevistan zapnutý"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "Svet sa plazí plochou zelenou hmlou.  Všetko je také pomalé."
+
+msgid "Spine warm"
+msgstr "Chrbtica teplá"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "Kryt tvojho Sandevistanu sa zahrieva."
+
+msgid "Spine hot"
+msgstr "Chrbtica horúca"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "Chrbtica ťa páli.  Sandevistan je blízko svojho limitu."
+
+msgid "Spine CRITICAL"
+msgstr "Chrbtica KRITICKÁ"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "Pred očami sa ti všetko vlní a bolia ťa zuby.  Vypni ho OKAMŽITE."
+
+msgid "Spine OVERLOADED"
+msgstr "Chrbtica PREŤAŽENÁ"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "Sandevistan beží nad limitom a spaľuje ti nervy.  Každá chvíľa stojí krv."
+
+msgid "Sandevistan cooling down"
+msgstr "Sandevistan chladne"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "Chladiče pozdĺž chrbtice pri chladnutí cvakajú.  Dovtedy sa Sandevistan nezapne."
+
+msgid "afterimage"
+msgstr "paobraz"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "CBM Sandevistan Mk.1"
+msgstr[1] "CBM Sandevistan Mk.1"
+msgstr[2] "CBM Sandevistan Mk.1"
+msgstr[3] "CBM Sandevistan Mk.1"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "Civilná jednotka chrbticového urýchľovača, stále v sterilnom obale.  Návod na inštaláciu obsahuje tri strany varovaní pred teplom a nervovou záťažou."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "CBM Sandevistan Mk.2"
+msgstr[1] "CBM Sandevistan Mk.2"
+msgstr[2] "CBM Sandevistan Mk.2"
+msgstr[3] "CBM Sandevistan Mk.2"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "Upravená jednotka chrbticového urýchľovača s chladičmi priskrutkovanými po celej dĺžke."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "CBM Sandevistan Mk.3"
+msgstr[1] "CBM Sandevistan Mk.3"
+msgstr[2] "CBM Sandevistan Mk.3"
+msgstr[3] "CBM Sandevistan Mk.3"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "Profesionálna jednotka chrbticového urýchľovača v kufri firemnej ochranky.  Štítok so sériovým číslom je stále neporušený."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "CBM Sandevistan Mk.4"
+msgstr[1] "CBM Sandevistan Mk.4"
+msgstr[2] "CBM Sandevistan Mk.4"
+msgstr[3] "CBM Sandevistan Mk.4"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "Špičková civilná jednotka chrbticového urýchľovača v polstrovanom kufri, so záručným listom, ktorý vypršal spolu so svetom."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "CBM Vojenský Sandevistan"
+msgstr[1] "CBM Vojenský Sandevistan"
+msgstr[2] "CBM Vojenský Sandevistan"
+msgstr[3] "CBM Vojenský Sandevistan"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "Matne čierny vojenský chrbticový urýchľovač so zbrúsenými sériovými číslami.  Chladiče sú po celej dĺžke ožehnuté.  Kto ho nosil pred tebou, asi sa nezastavil včas."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "CBM Prototyp Sandevistanu"
+msgstr[1] "CBM Prototyp Sandevistanu"
+msgstr[2] "CBM Prototyp Sandevistanu"
+msgstr[3] "CBM Prototyp Sandevistanu"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "Neoznačený chrbticový urýchľovač v laboratórnom kontajneri.  Polovica chladičov je spájkovaná ručne a lístok na kufri hovorí: „NEPREKRAČOVAŤ 30 SEKÚND“."
+
+msgid "Sandevistan"
+msgstr "Sandevistan"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "Pridáva rad Sandevistanov: šesť chrbticových CBM urýchľovačov, od civilného Mk.1 po vojenský prototyp, ktoré spomalia svet takmer do zastavenia.  Kým beží, tvoj zrak zozelenie, príšery takmer zamrznú a za sebou necháš stopu dúhových paobrazov.  Každá akcia míňa bionickú energiu a zahrieva chrbticu.  Nad 100% sa jednotka preťaží a zraňuje ťa; na limite skolabuje: krvácanie z nosa, omráčenie a dlhé chladnutie.  Všetky modely a štyri súvisiace vlastnosti sa dajú zvoliť pri tvorbe postavy."
+
+msgid "Heat-Tolerant Spine"
+msgstr "Žiaruvzdorná chrbtica"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "Tvoja nervová sústava ľahko znáša záťaž urýchľovačov.  Sandevistan sa u teba zahrieva o 25% pomalšie a pred vypnutím ho môžeš zatlačiť o 25% ďalej do preťaženia."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "Nervy prispôsobené chrómu"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "Tvoje telo je stvorené pre chróm.  Sandevistan sa zahrieva o 40% pomalšie, chladne o 50% rýchlejšie a preťaženie ťa zraňuje len o polovicu."
+
+msgid "Heat-Sensitive Spine"
+msgstr "Chrbtica citlivá na teplo"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "Urýchľovače ti nikdy nesedeli.  Sandevistan sa zahrieva o 40% rýchlejšie a v preťažení sa vypne o 25% skôr."
+
+msgid "Fragile Nerves"
+msgstr "Krehké nervy"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "Tvoje nervy ľahko vyhoria.  Sandevistan chladne o 40% pomalšie a preťaženie ťa zraňuje dvakrát viac."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>KOLAPS SANDEVISTANU.</color>  Svet sa prudko vráti na plnú rýchlosť."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "Z nosa ti tečie krv a podlaha sa pod tebou nakláňa."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "Tvojmu Sandevistanu došla energia a svet sa prudko vráti na normálnu rýchlosť."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "Sandevistan sa odmieta zapnúť: chrbtica na %d%%."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>Sandevistan zapnutý.</color>  Všetko okolo teba sa spomalí takmer do zastavenia."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "Vypínaš Sandevistan.  Svet prudko naberie rýchlosť."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>PREŤAŽENIE SANDEVISTANU.</color>  Tvoja chrbtica je nad limitom.  Teraz každá chvíľa stojí krv."
+
+msgid "OVERLOAD"
+msgstr "PREŤAŽENIE"
+
+msgid "ENGAGED"
+msgstr "ZAPNUTÝ"
+
+msgid "COOLING"
+msgstr "CHLADNE"
+
+msgid "ready"
+msgstr "pripravený"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "Teplo [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "Energia [%s] %4d kJ"

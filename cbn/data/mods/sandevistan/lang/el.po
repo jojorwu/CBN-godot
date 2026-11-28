@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "Sandevistan Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "Πολιτικός σπονδυλικός επιταχυντής βασικού επιπέδου.  Όταν ενεργοποιηθεί κινείσαι δύο φορές πιο γρήγορα και ο κόσμος επιβραδύνεται στο μισό.  Φθηνός στην εκκίνηση, αλλά οι αδύναμες ψύκτρες υπερθερμαίνονται γρήγορα και κάθε ενέργεια κοστίζει περισσότερη ενέργεια από ό,τι στα καλύτερα μοντέλα."
+
+msgid "Sandevistan Mk.2"
+msgstr "Sandevistan Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "Πολιτικός σπονδυλικός επιταχυντής τροποποιημένος στον δρόμο, με επιπλέον ψύκτρες.  Όταν ενεργοποιηθεί κινείσαι δυόμισι φορές πιο γρήγορα και ο κόσμος επιβραδύνεται στο 40% του ρυθμού του."
+
+msgid "Sandevistan Mk.3"
+msgstr "Sandevistan Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "Επαγγελματικός σπονδυλικός επιταχυντής που πουλιόταν σε εταιρική ασφάλεια.  Όταν ενεργοποιηθεί κινείσαι τρεις φορές πιο γρήγορα και ο κόσμος επιβραδύνεται στο 30% του ρυθμού του."
+
+msgid "Sandevistan Mk.4"
+msgstr "Sandevistan Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "Ο καλύτερος σπονδυλικός επιταχυντής που μπορούσε να αγοραστεί νόμιμα.  Όταν ενεργοποιηθεί κινείσαι τριάμισι φορές πιο γρήγορα και ο κόσμος επιβραδύνεται στο ένα τέταρτο του ρυθμού του."
+
+msgid "Military Sandevistan"
+msgstr "Στρατιωτικό Sandevistan"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "Στρατιωτικός σπονδυλικός επιταχυντής, πολύ πέρα από οτιδήποτε πουλιόταν στον δρόμο.  Όταν ενεργοποιηθεί κινείσαι τέσσερις φορές πιο γρήγορα ενώ ο κόσμος σχεδόν σταματά.  Οι στρατιωτικές ψύκτρες και η τροφοδοσία τον ψύχουν καλύτερα και ξοδεύουν λιγότερη ενέργεια ανά ενέργεια από κάθε πολιτικό μοντέλο."
+
+msgid "Prototype Sandevistan"
+msgstr "Πρωτότυπο Sandevistan"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "Πειραματικός σπονδυλικός επιταχυντής από στρατιωτικό εργαστήριο.  Όταν ενεργοποιηθεί κινείσαι πέντε φορές πιο γρήγορα ενώ ο χρόνος σχεδόν σταματά.  Το πιο αποδοτικό μοντέλο που φτιάχτηκε ποτέ, αλλά ζεσταίνεται πολύ."
+
+msgid "Sandevistan engaged"
+msgstr "Sandevistan ενεργό"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "Ο κόσμος σέρνεται μέσα σε μια επίπεδη πράσινη θολούρα.  Όλα είναι τόσο αργά."
+
+msgid "Spine warm"
+msgstr "Σπονδυλική ζεστή"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "Το περίβλημα του Sandevistan σου ζεσταίνεται."
+
+msgid "Spine hot"
+msgstr "Σπονδυλική καυτή"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "Η σπονδυλική σου καίει.  Το Sandevistan είναι κοντά στο όριό του."
+
+msgid "Spine CRITICAL"
+msgstr "Σπονδυλική ΚΡΙΣΙΜΗ"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "Η όρασή σου θολώνει και τα δόντια σου πονούν.  Κλείσ' το ΤΩΡΑ."
+
+msgid "Spine OVERLOADED"
+msgstr "Σπονδυλική ΥΠΕΡΦΟΡΤΩΜΕΝΗ"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "Το Sandevistan λειτουργεί πέρα από το όριό του και ψήνει τα νεύρα σου.  Κάθε στιγμή κοστίζει αίμα."
+
+msgid "Sandevistan cooling down"
+msgstr "Sandevistan σε ψύξη"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "Οι ψύκτρες κατά μήκος της σπονδυλικής σου τρίζουν καθώς κρυώνουν.  Μέχρι τότε το Sandevistan δεν θα ενεργοποιηθεί."
+
+msgid "afterimage"
+msgstr "μετείκασμα"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "CBM Sandevistan Mk.1"
+msgstr[1] "CBM Sandevistan Mk.1"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "Πολιτική μονάδα σπονδυλικού επιταχυντή, ακόμα σε αποστειρωμένη συσκευασία.  Το εγχειρίδιο εγκατάστασης έχει τρεις σελίδες προειδοποιήσεις για θερμότητα και νευρική καταπόνηση."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "CBM Sandevistan Mk.2"
+msgstr[1] "CBM Sandevistan Mk.2"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "Τροποποιημένη μονάδα σπονδυλικού επιταχυντή με ψύκτρες βιδωμένες σε όλο το μήκος της."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "CBM Sandevistan Mk.3"
+msgstr[1] "CBM Sandevistan Mk.3"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "Επαγγελματική μονάδα σπονδυλικού επιταχυντή σε θήκη εταιρικής ασφάλειας.  Η πινακίδα σειριακού αριθμού είναι ακόμα άθικτη."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "CBM Sandevistan Mk.4"
+msgstr[1] "CBM Sandevistan Mk.4"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "Κορυφαία πολιτική μονάδα σπονδυλικού επιταχυντή σε ενισχυμένη θήκη, με κάρτα εγγύησης που έληξε μαζί με τον κόσμο."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "CBM Στρατιωτικό Sandevistan"
+msgstr[1] "CBM Στρατιωτικό Sandevistan"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "Ματ μαύρος στρατιωτικός σπονδυλικός επιταχυντής με τροχισμένους σειριακούς αριθμούς.  Οι ψύκτρες είναι καμένες σε όλο το μήκος.  Όποιος τον φορούσε πριν από σένα μάλλον δεν σταμάτησε εγκαίρως."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "CBM Πρωτότυπο Sandevistan"
+msgstr[1] "CBM Πρωτότυπο Sandevistan"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "Ασήμαντος σπονδυλικός επιταχυντής σε εργαστηριακό δοχείο.  Οι μισές ψύκτρες είναι κολλημένες με το χέρι, και ένα σημείωμα στη θήκη γράφει: «ΟΧΙ ΠΑΝΩ ΑΠΟ 30 ΔΕΥΤΕΡΟΛΕΠΤΑ»."
+
+msgid "Sandevistan"
+msgstr "Sandevistan"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "Προσθέτει τη σειρά Sandevistan: έξι σπονδυλικά CBM επιτάχυνσης, από το πολιτικό Mk.1 ως το στρατιωτικό πρωτότυπο, που επιβραδύνουν τον κόσμο σχεδόν μέχρι να σταματήσει.  Όσο λειτουργεί, η όρασή σου γίνεται πράσινη, τα τέρατα σχεδόν παγώνουν και αφήνεις πίσω σου μια ουρά από ουράνια τόξα μετεικασμάτων.  Κάθε ενέργεια ξοδεύει βιονική ενέργεια και ζεσταίνει τη σπονδυλική.  Πάνω από 100% η μονάδα υπερφορτώνεται και σε τραυματίζει· στο όριο καταρρέει: ρινορραγία, ζάλη και μακρά ψύξη.  Όλα τα μοντέλα και τέσσερα σχετικά χαρακτηριστικά επιλέγονται στη δημιουργία χαρακτήρα."
+
+msgid "Heat-Tolerant Spine"
+msgstr "Θερμοανθεκτική σπονδυλική"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "Το νευρικό σου σύστημα αντέχει εύκολα την καταπόνηση των επιταχυντών.  Ένα Sandevistan ζεσταίνεται 25% πιο αργά σε σένα, και μπορείς να το σπρώξεις 25% πιο μακριά στην υπερφόρτωση πριν κλείσει."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "Νεύρα προσαρμοσμένα στο χρώμιο"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "Το σώμα σου γεννήθηκε για το χρώμιο.  Ένα Sandevistan ζεσταίνεται 40% πιο αργά, κρυώνει 50% πιο γρήγορα, και η υπερφόρτωση σε βλάπτει μόνο κατά το μισό."
+
+msgid "Heat-Sensitive Spine"
+msgstr "Θερμοευαίσθητη σπονδυλική"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "Οι επιταχυντές δεν σου ταίριαξαν ποτέ.  Ένα Sandevistan ζεσταίνεται 40% πιο γρήγορα και κλείνει 25% νωρίτερα στην υπερφόρτωση."
+
+msgid "Fragile Nerves"
+msgstr "Εύθραυστα νεύρα"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "Τα νεύρα σου καίγονται εύκολα.  Ένα Sandevistan κρυώνει 40% πιο αργά, και η υπερφόρτωση σε βλάπτει διπλάσια."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>ΚΑΤΑΡΡΕΥΣΗ SANDEVISTAN.</color>  Ο κόσμος επιστρέφει απότομα σε πλήρη ταχύτητα."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "Αίμα τρέχει από τη μύτη σου και το πάτωμα γέρνει κάτω από τα πόδια σου."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "Το Sandevistan σου μένει από ενέργεια και ο κόσμος επιστρέφει απότομα στην κανονική ταχύτητα."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "Το Sandevistan αρνείται να ενεργοποιηθεί: σπονδυλική στο %d%%."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>Sandevistan ενεργό.</color>  Όλα γύρω σου επιβραδύνονται σχεδόν μέχρι να σταματήσουν."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "Απενεργοποιείς το Sandevistan.  Ο κόσμος ξαναπαίρνει απότομα ταχύτητα."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>ΥΠΕΡΦΟΡΤΩΣΗ SANDEVISTAN.</color>  Η σπονδυλική σου είναι πέρα από το όριο.  Τώρα κάθε στιγμή κοστίζει αίμα."
+
+msgid "OVERLOAD"
+msgstr "ΥΠΕΡΦΟΡΤΩΣΗ"
+
+msgid "ENGAGED"
+msgstr "ΕΝΕΡΓΟ"
+
+msgid "COOLING"
+msgstr "ΨΥΞΗ"
+
+msgid "ready"
+msgstr "έτοιμο"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "Θερμότητα [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "Ενέργεια [%s] %4d kJ"

@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "Sandevistan Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "Giriş seviyesi sivil bir omurga hızlandırıcısı.  Devreye girdiğinde iki kat hızlı hareket edersin ve dünya yarı hıza düşer.  Çalıştırması ucuzdur ama zayıf soğutucuları çabuk ısınır ve her eylem daha iyi modellere göre daha fazla enerji harcar."
+
+msgid "Sandevistan Mk.2"
+msgstr "Sandevistan Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "Sokakta modifiye edilmiş, ek soğutuculu sivil bir omurga hızlandırıcısı.  Devreye girdiğinde iki buçuk kat hızlı hareket edersin ve dünya temposunun %40'ına yavaşlar."
+
+msgid "Sandevistan Mk.3"
+msgstr "Sandevistan Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "Şirket güvenliğine satılan profesyonel bir omurga hızlandırıcısı.  Devreye girdiğinde üç kat hızlı hareket edersin ve dünya temposunun %30'una yavaşlar."
+
+msgid "Sandevistan Mk.4"
+msgstr "Sandevistan Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "Yasal olarak satın alınabilecek en iyi omurga hızlandırıcısı.  Devreye girdiğinde üç buçuk kat hızlı hareket edersin ve dünya temposunun dörtte birine yavaşlar."
+
+msgid "Military Sandevistan"
+msgstr "Askeri Sandevistan"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "Sokakta satılan her şeyin çok ötesinde bir askeri omurga hızlandırıcısı.  Devreye girdiğinde dört kat hızlı hareket edersin, dünya ise neredeyse durur.  Askeri soğutucular ve güç hatları onu herhangi bir sivil modelden daha iyi soğutur ve eylem başına daha az enerji harcatır."
+
+msgid "Prototype Sandevistan"
+msgstr "Sandevistan Prototipi"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "Askeri bir laboratuvardan çıkma deneysel bir omurga hızlandırıcısı.  Devreye girdiğinde beş kat hızlı hareket edersin, zaman ise neredeyse durur.  Şimdiye kadar yapılmış en verimli model, ama çok ısınır."
+
+msgid "Sandevistan engaged"
+msgstr "Sandevistan devrede"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "Dünya düz, yeşil bir pusun içinde sürünüyor.  Her şey çok yavaş."
+
+msgid "Spine warm"
+msgstr "Omurga ılık"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "Sandevistan gövden ısınmaya başladı."
+
+msgid "Spine hot"
+msgstr "Omurga sıcak"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "Omurgan yanıyor.  Sandevistan sınırına yakın."
+
+msgid "Spine CRITICAL"
+msgstr "Omurga KRİTİK"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "Görüşün bulanıklaşıyor, dişlerin sızlıyor.  HEMEN kapat."
+
+msgid "Spine OVERLOADED"
+msgstr "Omurga AŞIRI YÜKLÜ"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "Sandevistan sınırının ötesinde çalışıyor ve sinirlerini kızartıyor.  Her an kana mal oluyor."
+
+msgid "Sandevistan cooling down"
+msgstr "Sandevistan soğuyor"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "Omurgan boyunca uzanan soğutucular soğurken tıkırdıyor.  Soğuyana kadar Sandevistan devreye girmeyecek."
+
+msgid "afterimage"
+msgstr "ardıl görüntü"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "Sandevistan Mk.1 CBM"
+msgstr[1] "Sandevistan Mk.1 CBM"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "Hâlâ steril ambalajında duran sivil bir omurga hızlandırıcı ünitesi.  Kurulum kılavuzunda ısı ve sinirsel yük hakkında üç sayfa uyarı var."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "Sandevistan Mk.2 CBM"
+msgstr[1] "Sandevistan Mk.2 CBM"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "Boydan boya cıvatalanmış ek soğutucularla modifiye edilmiş bir omurga hızlandırıcı ünitesi."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "Sandevistan Mk.3 CBM"
+msgstr[1] "Sandevistan Mk.3 CBM"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "Şirket güvenliği çantasında profesyonel bir omurga hızlandırıcı ünitesi.  Seri numarası plakası hâlâ sağlam."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "Sandevistan Mk.4 CBM"
+msgstr[1] "Sandevistan Mk.4 CBM"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "Dolgulu bir çantada üst düzey sivil omurga hızlandırıcı ünitesi; garanti kartının süresi dünyayla birlikte dolmuş."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "Askeri Sandevistan CBM"
+msgstr[1] "Askeri Sandevistan CBM"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "Seri numaraları kazınmış, mat siyah askeri bir omurga hızlandırıcısı.  Soğutucuları boydan boya kavrulmuş.  Senden önce takan kişi muhtemelen zamanında duramadı."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "Sandevistan Prototipi CBM"
+msgstr[1] "Sandevistan Prototipi CBM"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "Laboratuvar muhafaza kutusunda işaretsiz bir omurga hızlandırıcısı.  Soğutucuların yarısı elle lehimlenmiş ve kutunun üstündeki notta \"30 SANİYEYİ AŞMA\" yazıyor."
+
+msgid "Sandevistan"
+msgstr "Sandevistan"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "Sandevistan serisini ekler: sivil Mk.1'den askeri prototipe kadar dünyayı neredeyse durduran altı omurga hızlandırıcı CBM.  Biri çalışırken görüşün yeşile döner, canavarlar neredeyse donar ve arkanda gökkuşağı renginde ardıl görüntüler bırakırsın.  Her eylem biyonik enerji harcar ve omurgayı ısıtır.  %100'ün üzerinde ünite aşırı yüklenir ve sana zarar verir; sınırda çöker: burun kanaması, sersemleme ve uzun soğuma.  Tüm modeller ve ilgili dört özellik karakter oluştururken seçilebilir."
+
+msgid "Heat-Tolerant Spine"
+msgstr "Isıya Dayanıklı Omurga"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "Sinir sistemin hızlandırıcıların yükünü kolayca kaldırır.  Sandevistan sende %25 daha yavaş ısınır ve kapanmadan önce onu aşırı yüke %25 daha fazla zorlayabilirsin."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "Kroma Uyumlu Sinirler"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "Vücudun krom için doğmuş.  Sandevistan %40 daha yavaş ısınır, %50 daha hızlı soğur ve aşırı yük sana yalnızca yarısı kadar zarar verir."
+
+msgid "Heat-Sensitive Spine"
+msgstr "Isıya Duyarlı Omurga"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "Hızlandırıcılar sana hiç uymadı.  Sandevistan %40 daha hızlı ısınır ve aşırı yükte %25 daha erken kapanır."
+
+msgid "Fragile Nerves"
+msgstr "Kırılgan Sinirler"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "Sinirlerin kolayca yanar.  Sandevistan %40 daha yavaş soğur ve aşırı yük sana iki kat zarar verir."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>SANDEVISTAN ÇÖKTÜ.</color>  Dünya bir anda tam hıza geri dönüyor."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "Burnundan kan akıyor ve zemin altında yalpalıyor."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "Sandevistan'ının enerjisi bitiyor ve dünya aniden normal hızına dönüyor."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "Sandevistan devreye girmeyi reddediyor: omurga %%%d."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>Sandevistan devrede.</color>  Etrafındaki her şey neredeyse duracak kadar yavaşlıyor."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "Sandevistan'ı kapatıyorsun.  Dünya aniden hızlanıyor."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>SANDEVISTAN AŞIRI YÜK.</color>  Omurgan sınırını aştı.  Artık her an kana mal oluyor."
+
+msgid "OVERLOAD"
+msgstr "AŞIRI YÜK"
+
+msgid "ENGAGED"
+msgstr "DEVREDE"
+
+msgid "COOLING"
+msgstr "SOĞUYOR"
+
+msgid "ready"
+msgstr "hazır"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "Isı [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "Enerji [%s] %4d kJ"

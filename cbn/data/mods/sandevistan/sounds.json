@@ -1,0 +1,23 @@
+[
+  {
+    "type": "sound_effect",
+    "id": "sandevistan",
+    "variant": "activate",
+    "volume": 100,
+    "files": [ "sound/sandevistan_on.ogg" ]
+  },
+  {
+    "type": "sound_effect",
+    "id": "sandevistan",
+    "variant": "deactivate",
+    "volume": 90,
+    "files": [ "sound/sandevistan_off.ogg" ]
+  },
+  {
+    "type": "sound_effect",
+    "id": "sandevistan",
+    "variant": "overheat",
+    "volume": 100,
+    "files": [ "sound/sandevistan_overheat.ogg" ]
+  }
+]

@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cbn-gotod mods\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sandevistan Mk.1"
+msgstr "Sandevistan Mk.1"
+
+msgid "An entry-level civilian speedware spine.  When engaged you move twice as fast and the world slows to half pace.  Cheap to start, but poor heat sinks make it overheat quickly and every move costs more power than on better units."
+msgstr "Een civiele instap-ruggengraatversneller.  Ingeschakeld beweeg je twee keer zo snel en vertraagt de wereld tot de helft.  Goedkoop om te starten, maar de zwakke koellichamen raken snel oververhit en elke actie kost meer energie dan bij betere modellen."
+
+msgid "Sandevistan Mk.2"
+msgstr "Sandevistan Mk.2"
+
+msgid "A street-tuned civilian speedware spine with aftermarket heat sinks.  When engaged you move two and a half times as fast and the world slows to 40% of its pace."
+msgstr "Een op straat getunede civiele ruggengraatversneller met extra koellichamen.  Ingeschakeld beweeg je tweeënhalf keer zo snel en vertraagt de wereld tot 40% van haar tempo."
+
+msgid "Sandevistan Mk.3"
+msgstr "Sandevistan Mk.3"
+
+msgid "A professional-grade speedware spine sold to corporate security.  When engaged you move three times as fast and the world slows to 30% of its pace."
+msgstr "Een professionele ruggengraatversneller, verkocht aan bedrijfsbeveiliging.  Ingeschakeld beweeg je drie keer zo snel en vertraagt de wereld tot 30% van haar tempo."
+
+msgid "Sandevistan Mk.4"
+msgstr "Sandevistan Mk.4"
+
+msgid "The best speedware spine money could legally buy.  When engaged you move three and a half times as fast and the world slows to a quarter of its pace."
+msgstr "De beste ruggengraatversneller die je legaal kon kopen.  Ingeschakeld beweeg je drieënhalf keer zo snel en vertraagt de wereld tot een kwart van haar tempo."
+
+msgid "Military Sandevistan"
+msgstr "Militaire Sandevistan"
+
+msgid "A military speedware spine, far beyond anything sold on the street.  When engaged you move four times as fast while the world all but stops.  Military heat sinks and power routing make it cool better and spend less power per move than any civilian unit."
+msgstr "Een militaire ruggengraatversneller, ver voorbij alles wat op straat werd verkocht.  Ingeschakeld beweeg je vier keer zo snel terwijl de wereld bijna stilstaat.  Militaire koellichamen en stroomvoorziening koelen beter en verbruiken minder energie per actie dan elk civiel model."
+
+msgid "Prototype Sandevistan"
+msgstr "Sandevistan-prototype"
+
+msgid "An experimental speedware spine from a military lab.  When engaged you move five times as fast while time all but stands still.  The most efficient unit ever built, but it runs hot."
+msgstr "Een experimentele ruggengraatversneller uit een militair lab.  Ingeschakeld beweeg je vijf keer zo snel terwijl de tijd bijna stilstaat.  Het efficiëntste model ooit gebouwd, maar het wordt heet."
+
+msgid "Sandevistan engaged"
+msgstr "Sandevistan actief"
+
+msgid "The world crawls by in a flat green haze.  Everything is so slow."
+msgstr "De wereld kruipt voorbij in een vlakke groene waas.  Alles is zo traag."
+
+msgid "Spine warm"
+msgstr "Ruggengraat warm"
+
+msgid "Your Sandevistan housing is warming up."
+msgstr "De behuizing van je Sandevistan wordt warm."
+
+msgid "Spine hot"
+msgstr "Ruggengraat heet"
+
+msgid "Your spine burns.  The Sandevistan is close to its limit."
+msgstr "Je ruggengraat brandt.  De Sandevistan zit dicht bij zijn grens."
+
+msgid "Spine CRITICAL"
+msgstr "Ruggengraat KRITIEK"
+
+msgid "Your vision swims and your teeth ache.  Shut it down NOW."
+msgstr "Je zicht zwemt en je tanden doen pijn.  Zet hem NU uit."
+
+msgid "Spine OVERLOADED"
+msgstr "Ruggengraat OVERBELAST"
+
+msgid "The Sandevistan runs past its limit and is cooking your nerves.  Every moment costs blood."
+msgstr "De Sandevistan draait boven zijn grens en kookt je zenuwen.  Elk moment kost bloed."
+
+msgid "Sandevistan cooling down"
+msgstr "Sandevistan koelt af"
+
+msgid "The heat sinks along your spine tick as they cool.  The Sandevistan will not engage until they do."
+msgstr "De koellichamen langs je ruggengraat tikken terwijl ze afkoelen.  Tot dan schakelt de Sandevistan niet in."
+
+msgid "afterimage"
+msgstr "nabeeld"
+
+msgid "Sandevistan Mk.1 CBM"
+msgid_plural "Sandevistan Mk.1 CBMs"
+msgstr[0] "Sandevistan Mk.1 CBM"
+msgstr[1] "Sandevistan Mk.1 CBM"
+
+msgid "A civilian-grade spinal speedware unit, still sealed in sterile wrap.  The installation manual covers three pages of warnings about heat and neural strain."
+msgstr "Een civiele ruggengraatversneller, nog in steriele verpakking.  De installatiehandleiding bevat drie pagina's waarschuwingen over hitte en zenuwbelasting."
+
+msgid "Sandevistan Mk.2 CBM"
+msgid_plural "Sandevistan Mk.2 CBMs"
+msgstr[0] "Sandevistan Mk.2 CBM"
+msgstr[1] "Sandevistan Mk.2 CBM"
+
+msgid "A street-tuned spinal speedware unit with aftermarket heat sinks bolted along its length."
+msgstr "Een getunede ruggengraatversneller met koellichamen die over de hele lengte zijn vastgeschroefd."
+
+msgid "Sandevistan Mk.3 CBM"
+msgid_plural "Sandevistan Mk.3 CBMs"
+msgstr[0] "Sandevistan Mk.3 CBM"
+msgstr[1] "Sandevistan Mk.3 CBM"
+
+msgid "A professional spinal speedware unit in a corporate security case.  The serial plate is still intact."
+msgstr "Een professionele ruggengraatversneller in een koffer van bedrijfsbeveiliging.  Het serienummerplaatje is nog intact."
+
+msgid "Sandevistan Mk.4 CBM"
+msgid_plural "Sandevistan Mk.4 CBMs"
+msgstr[0] "Sandevistan Mk.4 CBM"
+msgstr[1] "Sandevistan Mk.4 CBM"
+
+msgid "A top-shelf civilian spinal speedware unit in a padded case, with a warranty card that expired with the world."
+msgstr "Een civiele topversneller voor de ruggengraat in een gewatteerde koffer, met een garantiebewijs dat samen met de wereld is verlopen."
+
+msgid "Military Sandevistan CBM"
+msgid_plural "Military Sandevistan CBMs"
+msgstr[0] "Militaire Sandevistan CBM"
+msgstr[1] "Militaire Sandevistan CBM"
+
+msgid "A matte-black military speedware spine stamped with serial numbers that have been ground off.  The heat sinks along its length are scorched.  Whoever wore it before you probably did not stop in time."
+msgstr "Een matzwarte militaire ruggengraatversneller met weggevijlde serienummers.  De koellichamen zijn over de hele lengte geschroeid.  Wie hem voor jou droeg, stopte waarschijnlijk niet op tijd."
+
+msgid "Prototype Sandevistan CBM"
+msgid_plural "Prototype Sandevistan CBMs"
+msgstr[0] "Sandevistan-prototype CBM"
+msgstr[1] "Sandevistan-prototype CBM"
+
+msgid "An unmarked speedware spine in a lab containment case.  Half of its heat sinks are hand-soldered, and a sticky note on the case reads: \"DO NOT EXCEED 30 SECONDS\"."
+msgstr "Een ongemarkeerde ruggengraatversneller in een labcontainer.  De helft van de koellichamen is met de hand gesoldeerd, en een briefje op de koffer zegt: \"NIET LANGER DAN 30 SECONDEN\"."
+
+msgid "Sandevistan"
+msgstr "Sandevistan"
+
+msgid "Adds the Sandevistan line: six spinal speedware CBMs, from the civilian Mk.1 to a military prototype, that slow the world to a crawl.  While one runs your vision turns green, monsters nearly freeze and you leave a trail of rainbow afterimages.  Every move drains bionic power and heats the spine.  Past 100% the unit overloads and hurts you; at the limit it crashes: nosebleed, stun and a long cooldown.  All units and four related traits can be picked at character creation."
+msgstr "Voegt de Sandevistan-reeks toe: zes ruggengraatversneller-CBM's, van de civiele Mk.1 tot een militair prototype, die de wereld bijna laten stilstaan.  Terwijl er een draait wordt je zicht groen, bevriezen monsters bijna en laat je een spoor van regenboognabeelden achter.  Elke actie kost bionische energie en verwarmt de ruggengraat.  Boven 100% raakt de eenheid overbelast en verwondt je; op de grens crasht hij: neusbloeding, verdoving en een lange afkoeltijd.  Alle modellen en vier bijbehorende eigenschappen zijn kiesbaar bij het maken van een personage."
+
+msgid "Heat-Tolerant Spine"
+msgstr "Hittebestendige ruggengraat"
+
+msgid "Your nervous system shrugs off the strain of speedware.  A Sandevistan heats up 25% slower in you, and you can push it 25% further into overload before it shuts down."
+msgstr "Je zenuwstelsel kan de belasting van versnellers goed aan.  Een Sandevistan warmt bij jou 25% langzamer op, en je kunt hem 25% verder in overbelasting duwen voor hij uitschakelt."
+
+msgid "Chrome-Adapted Nerves"
+msgstr "Chroomaangepaste zenuwen"
+
+msgid "Your body was born for chrome.  A Sandevistan heats up 40% slower, cools down 50% faster, and overload hurts you only half as much."
+msgstr "Je lichaam is geboren voor chroom.  Een Sandevistan warmt 40% langzamer op, koelt 50% sneller af, en overbelasting doet je maar half zoveel schade."
+
+msgid "Heat-Sensitive Spine"
+msgstr "Hittegevoelige ruggengraat"
+
+msgid "Speedware never sat well with you.  A Sandevistan heats up 40% faster, and it shuts down 25% earlier in overload."
+msgstr "Versnellers zijn je nooit goed bevallen.  Een Sandevistan warmt 40% sneller op en schakelt in overbelasting 25% eerder uit."
+
+msgid "Fragile Nerves"
+msgstr "Fragiele zenuwen"
+
+msgid "Your nerves burn out easily.  A Sandevistan cools down 40% slower, and overload hurts you twice as much."
+msgstr "Je zenuwen branden makkelijk door.  Een Sandevistan koelt 40% langzamer af, en overbelasting doet je dubbel zoveel schade."
+
+msgid "<color_light_red>SANDEVISTAN CRASH.</color>  The world slams back to full speed."
+msgstr "<color_light_red>SANDEVISTAN-CRASH.</color>  De wereld schiet terug naar volle snelheid."
+
+msgid "Blood runs from your nose and the floor tilts under you."
+msgstr "Bloed loopt uit je neus en de vloer kantelt onder je."
+
+msgid "Your Sandevistan runs out of power and the world snaps back to speed."
+msgstr "Je Sandevistan heeft geen energie meer en de wereld schiet terug naar normale snelheid."
+
+msgid "The Sandevistan refuses to engage: spine at %d%%."
+msgstr "De Sandevistan weigert in te schakelen: ruggengraat op %d%%."
+
+msgid "<color_light_green>Sandevistan engaged.</color>  Everything around you slows to a crawl."
+msgstr "<color_light_green>Sandevistan actief.</color>  Alles om je heen vertraagt bijna tot stilstand."
+
+msgid "You disengage the Sandevistan.  The world lurches back up to speed."
+msgstr "Je schakelt de Sandevistan uit.  De wereld schiet terug op snelheid."
+
+msgid "<color_red>SANDEVISTAN OVERLOAD.</color>  Your spine is past its limit.  Every moment now costs blood."
+msgstr "<color_red>SANDEVISTAN OVERBELAST.</color>  Je ruggengraat is over zijn grens.  Elk moment kost nu bloed."
+
+msgid "OVERLOAD"
+msgstr "OVERBELAST"
+
+msgid "ENGAGED"
+msgstr "ACTIEF"
+
+msgid "COOLING"
+msgstr "KOELT AF"
+
+msgid "ready"
+msgstr "klaar"
+
+msgid "Heat  [%s] %3d%%"
+msgstr "Hitte [%s] %3d%%"
+
+msgid "Power [%s] %4d kJ"
+msgstr "Energie [%s] %4d kJ"
